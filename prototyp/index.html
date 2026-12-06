@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuselské prší</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: hospodská karetní hra, vesele a s nuselským humorem
+   IDEA stůl v nuselské hospodě, za oknem Nuselské údolí s mostem; název jako pražská smaltovaná uliční cedule
+   PICTURE samotný herní stůl: soupeři nahoře, balíčky uprostřed, tvoje ruka dole; nad ním kreslené panorama
+   COLOUR tramvajová červená, dřevo stolu, papír karet, modrá Botiče; v noci tmavé nebe a rozsvícená okna
+   TYPE Barlow Condensed (cedule, karty) + Barlow
+   LAYOUT laptop: stůl vlevo, tácek a záznam vpravo; telefon: cedule, stůl, ruka, pod tím tácek */
+:root{color-scheme:light dark;--bg:light-dark(#efe5cf,#10172a);--ink:light-dark(#231f1a,#f1ebdd);--mute:light-dark(#6b604f,#a8a191);--panel:light-dark(#fbf5e6,#19223a);--line:light-dark(#d6c8a8,#2e3a5c);--red:#c8102e;--blue:light-dark(#1f6fb2,#6aaee8);--sky1:light-dark(#f7dcae,#0b1330);--sky2:light-dark(#b9d6e8,#2a3c6c);--sun:light-dark(#f2b441,#efe6c8);--hill:light-dark(#93ab8b,#1f2d4a);--hill2:light-dark(#7b9876,#18233d);--bas:light-dark(#5f7a63,#141d33);--bridge:light-dark(#c9c2b2,#55607e);--house:light-dark(#ecd8b6,#26304d);--house2:light-dark(#dcc39c,#1f2842);--roof:light-dark(#b5583b,#3b3043);--win:light-dark(#8395a6,#ffd56e);--street:light-dark(#8a8173,#232a3c);--wood:light-dark(#8d5c30,#4a301c);--wood2:light-dark(#764c26,#3a2515);--onwood:#fff6e4;--card:#fffdf7;--cink:#1b1b1b;--cred:#c8102e;--cd:#c8102e;--cc:#1b1b1b;--cw:clamp(54px,8.6vw,80px)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+:root.four{--cd:#1d5fd1;--cc:#1f7a3a}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h2{font:700 22px/1.1 'Barlow Condensed',sans-serif;margin:0 0 8px}
+.top{position:relative;height:clamp(118px,18vw,196px);overflow:hidden;border-bottom:6px solid var(--red)}
+.pano{position:absolute;inset:0;width:100%;height:100%}
+.s1{stop-color:var(--sky1)}
+.s2{stop-color:var(--sky2)}
+.sun{fill:var(--sun)}
+.hill{fill:var(--hill)}
+.hill2{fill:var(--hill2)}
+.bas{fill:var(--bas)}
+.br{fill:var(--bridge)}
+.mt{fill:var(--sky2)}
+.h1{fill:var(--house)}
+.h2{fill:var(--house2)}
+.roof{fill:var(--roof)}
+.w{fill:var(--win)}
+.st{fill:var(--street)}
+.sign{position:absolute;left:max(4vw,16px);bottom:16px;background:var(--red);color:#fff;border:3px solid #fff;outline:2px solid var(--red);border-radius:7px;padding:5px 16px 7px;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.sign small{display:block;font:600 14px/1 'Barlow Condensed',sans-serif}
+.sign h1{margin:3px 0 0;font:700 clamp(30px,4.4vw,46px)/1 'Barlow Condensed',sans-serif;letter-spacing:-.01em}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;max-width:1240px;margin:0 auto;padding:20px max(3vw,16px)}
+.table{background:repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 2px,transparent 2px 11px),linear-gradient(var(--wood),var(--wood2));color:var(--onwood);border-radius:22px;padding:14px;box-shadow:inset 0 0 0 6px rgba(0,0,0,.14);display:grid;gap:10px;align-content:start}
+.opps{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px}
+.opp{position:relative;display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 8px;align-items:center;background:rgba(0,0,0,.2);border-radius:12px;padding:8px;border:2px solid transparent}
+.opp.on{border-color:#ffd56e;background:rgba(255,213,110,.18)}
+.opp .av{width:40px;height:40px;grid-row:span 2}
+.opp b{font:700 17px/1.1 'Barlow Condensed',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.opp .meta{font-size:13px;opacity:.9;white-space:nowrap}
+.minis{grid-column:1/-1;display:flex;height:24px;padding:4px 0 0 4px}
+.minis i{width:15px;height:21px;border-radius:3px;margin-left:-5px;background:#c8102e repeating-linear-gradient(45deg,rgba(255,248,232,.3) 0 2px,transparent 2px 6px);border:1.5px solid #fff8e8}
+.bub{position:absolute;left:50%;bottom:-6px;transform:translate(-50%,100%);background:#fff;color:#1b1b1b;font:700 16px/1 'Barlow Condensed',sans-serif;padding:6px 10px;border-radius:12px;white-space:nowrap;z-index:3;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.mid{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(14px,3vw,34px);padding:14px 0 6px}
+.pile{display:flex;align-items:flex-end;gap:10px}
+.stack{display:grid;justify-items:center;gap:6px;font-size:13px}
+.stack .card{box-shadow:2px 2px 0 #fff8e8,4px 4px 0 rgba(0,0,0,.3)}
+.peek{display:grid;justify-items:center;gap:4px;font-size:13px}
+.peek .card{transform:rotate(-6deg)}
+.disc{position:relative;width:calc(var(--cw)*1.5);height:calc(var(--cw)*1.62);display:grid;place-items:center}
+.disc .card{position:absolute}
+.as{position:absolute;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--blue);color:#fff;font:700 14px/1 'Barlow Condensed',sans-serif;padding:4px 8px;border-radius:8px;white-space:nowrap;z-index:2}
+.state{display:grid;gap:6px;min-width:128px}
+.suit{display:flex;align-items:center;gap:8px;background:var(--card);border-radius:12px;padding:6px 12px}
+.suit b{font-size:36px;line-height:1}
+.suit span{font:600 15px/1.05 'Barlow Condensed',sans-serif;color:#1b1b1b}
+.eff{background:var(--red);color:#fff;border-radius:10px;padding:5px 10px;font:700 19px/1 'Barlow Condensed',sans-serif;text-align:center;border:2px solid #fff8e8}
+.dir{display:flex;align-items:center;gap:6px;font-size:14px}
+.dir svg{width:24px;height:24px}
+.dir.ccw svg{transform:scaleX(-1)}
+.card{position:relative;flex:none;display:block;width:var(--cw);height:calc(var(--cw)*1.42);border-radius:calc(var(--cw)*.1);background:var(--card);color:var(--cink);border:1px solid rgba(0,0,0,.3);box-shadow:0 2px 0 rgba(0,0,0,.28);font:700 calc(var(--cw)*.25)/1 'Barlow Condensed',sans-serif;padding:0;text-align:center}
+.card.mini{--cw:42px}
+.card .ix{position:absolute;left:7%;top:5%;display:flex;flex-direction:column;align-items:center;line-height:.92}
+.card .ix i{font-style:normal;font-size:.85em}
+.card .ix.b{left:auto;top:auto;right:7%;bottom:5%;transform:rotate(180deg)}
+.card .pip{position:absolute;inset:0;display:grid;place-items:center;font-size:calc(var(--cw)*.5);line-height:1}
+.card.rA .pip{font-size:calc(var(--cw)*.78)}
+.card .art{position:absolute;left:24%;top:20%;width:52%;height:52%;fill:currentColor;stroke:currentColor}
+.card .tag{position:absolute;left:9%;right:9%;bottom:15%;font-size:calc(var(--cw)*.15);line-height:1.25;background:var(--cd);color:#fff;border-radius:3px}
+.card .tag.jt{background:#1f6fb2}
+.cH{color:var(--cred)}
+.cD{color:var(--cd)}
+.cC{color:var(--cc)}
+.cS{color:var(--cink)}
+.jk{color:#1f6fb2}
+.card.back{background:#c8102e repeating-linear-gradient(45deg,rgba(255,248,232,.24) 0 3px,transparent 3px 9px);border:3px solid #fff8e8}
+.card.back::after{content:'NP';position:absolute;inset:0;display:grid;place-items:center;color:#fff8e8;font:700 calc(var(--cw)*.3)/1 'Barlow Condensed',sans-serif}
+.card.empty{background:transparent;border:2px dashed rgba(255,246,228,.5);box-shadow:none}
+.new{animation:drop .35s ease-out}
+@keyframes drop{from{transform:translateY(46px) scale(1.12);opacity:.3}}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 10px;text-align:center}
+.msg{flex:1 1 100%;font:600 17px/1.3 Barlow,sans-serif;min-height:1.3em;text-wrap:balance}
+.msg em{font-style:normal;background:#ffd56e;color:#2a1c10;border-radius:6px;padding:0 6px;margin-right:6px}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:0;font:700 18px/1 'Barlow Condensed',sans-serif;cursor:pointer;background:#fff6e4;color:#2a1c10;box-shadow:0 3px 0 rgba(0,0,0,.32)}
+.btn.red{background:var(--red);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.32)}
+.btn:focus-visible,.card:focus-visible,.sbtn:focus-visible{outline:3px solid #ffd56e;outline-offset:2px}
+.btn[disabled]{opacity:.5;cursor:default}
+.pulse{animation:pl 1s ease-in-out infinite}
+@keyframes pl{50%{transform:scale(1.07)}}
+.timer{flex:1 1 100%;height:6px;background:rgba(255,255,255,.22);border-radius:3px;overflow:hidden;max-width:420px}
+.timer i{display:block;height:100%;background:#ffd56e;animation:tm 3s linear forwards}
+@keyframes tm{from{width:100%}to{width:0}}
+.hand{display:flex;justify-content:center;padding:18px 6px 6px;min-height:calc(var(--cw)*1.42 + 26px);border-top:2px dashed rgba(255,246,228,.25)}
+.hand .card{cursor:pointer;transition:transform .15s}
+.hand .card+.card{margin-left:var(--ov,6px)}
+.hand .card:hover,.hand .card:focus-visible{z-index:2}
+.hand .card.ok{transform:translateY(-12px)}
+.hand .card.ok:hover{transform:translateY(-18px)}
+.hand .card.no{filter:brightness(.82) saturate(.7)}
+.hand .card.sel{transform:translateY(-18px);outline:3px solid #ffd56e}
+.shake{animation:sh .35s}
+@keyframes sh{25%{translate:-6px 0}75%{translate:6px 0}}
+.side{display:grid;gap:16px;align-content:start}
+.mat{background:#fbf3e1;color:#2b2118;border-radius:28px;padding:18px;border:2px dashed rgba(200,16,46,.55);box-shadow:0 0 0 7px #fbf3e1,0 9px 0 4px rgba(0,0,0,.14);margin:7px}
+.mat h2{color:var(--red)}
+.mt{margin:-4px 0 10px;font-size:14px;color:#6b5d48}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:5px 6px;border-radius:8px}
+.mrow.on{background:rgba(200,16,46,.1)}
+.mrow span:first-child{font:600 17px/1.1 'Barlow Condensed',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.tal line{stroke:#c8102e;stroke-width:2.3;stroke-linecap:round}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}
+.log ol{list-style:none;margin:0;padding:0;font-size:15px;max-height:270px;overflow:auto}
+.log li{padding:6px 0;border-top:1px solid var(--line)}
+.log li:first-child{border-top:0;font-weight:600}
+.set summary{font:700 20px 'Barlow Condensed',sans-serif;cursor:pointer;min-height:32px}
+.set form{display:grid;gap:10px;margin-top:10px}
+.set label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px}
+.set select{font:16px Barlow,sans-serif;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 8px}
+.set input[type=checkbox]{width:22px;height:22px;accent-color:var(--red)}
+.band{max-width:1240px;margin:0 auto;padding:8px max(3vw,16px) 28px}
+.cheat{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.cheat li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.cheat b{grid-row:span 2;font:700 26px/1 'Barlow Condensed',sans-serif;color:var(--red);min-width:42px;text-align:center}
+.cheat span{font:600 16px/1.15 'Barlow Condensed',sans-serif}
+.cheat small{font-size:13px;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);margin:14px 0 0}
+.modal{position:fixed;inset:0;background:rgba(10,12,20,.55);display:grid;place-items:center;padding:16px;z-index:10}
+.modal[hidden]{display:none}
+.dlg{background:var(--panel);color:var(--ink);border-radius:18px;padding:22px;max-width:560px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 18px 48px rgba(0,0,0,.35);display:grid;gap:12px}
+.dlg p{margin:0}
+.suits{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px}
+.sbtn{min-height:84px;border-radius:14px;border:2px solid var(--line);background:var(--card);font:600 17px 'Barlow Condensed',sans-serif;cursor:pointer;display:grid;place-items:center;padding:6px}
+.sbtn b{font-size:36px;line-height:1}
+.scroll{overflow-x:auto}
+.res table{width:100%;border-collapse:collapse;font-size:15px}
+.res th,.res td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.res th.num,.res td.num{text-align:right}
+.res tr.win td:first-child{color:#2f8a4e;font-weight:600}
+.res tr.lose td:first-child{color:var(--red);font-weight:600}
+.hc span{white-space:nowrap;margin-right:4px;font-weight:600}
+.hc .cS,.hc .cC{color:var(--ink)}
+.four .hc .cC{color:#3aa05c}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}}
+@media(max-width:600px){.wrap{padding-top:12px}.table{padding:10px;border-radius:16px}.state{min-width:0}.suit b{font-size:28px}.opp{padding:6px}.msg{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.new,.pulse,.shake{animation:none}.hand .card{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+<svg class="pano" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s1"/><stop offset="1" class="s2"/></linearGradient><pattern id="win" width="16" height="18" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="6" height="8" class="w"/></pattern></defs>
+<rect width="1200" height="220" fill="url(#sky)"/>
+<circle cx="1080" cy="50" r="22" class="sun"/>
+<path class="hill" d="M0 150 C80 110 170 98 260 104 C330 110 360 130 390 160 L390 220 L0 220Z"/>
+<g class="bas"><rect x="146" y="72" width="72" height="34"/><path d="M154 72V40l6-20 6 20v32zM198 72V40l6-20 6 20v32z"/></g>
+<path class="hill2" d="M880 122 C960 102 1060 96 1200 100 V220 H880Z"/>
+<rect class="br" x="250" y="90" width="700" height="17"/>
+<rect class="mt" x="290" y="95" width="620" height="6"/>
+<rect x="540" y="95" width="110" height="6" fill="#c8102e"/>
+<g class="br"><rect x="376" y="106" width="18" height="114"/><rect x="536" y="106" width="18" height="114"/><rect x="696" y="106" width="18" height="114"/><rect x="856" y="106" width="18" height="114"/></g>
+<g id="houses"></g>
+<rect class="st" x="0" y="208" width="1200" height="12"/>
+<g transform="translate(700 172)"><line x1="78" y1="-14" x2="122" y2="-14" stroke="#333" stroke-width="2"/><path d="M86 0L100-14L114 0" stroke="#333" stroke-width="2" fill="none"/><path d="M0 36V9Q0 0 10 0H186Q196 0 196 10V36Z" fill="#c8102e"/><rect x="0" y="9" width="196" height="12" fill="#f3ead6"/><g fill="#33404f"><rect x="12" y="11" width="22" height="8" rx="2"/><rect x="42" y="11" width="22" height="8" rx="2"/><rect x="72" y="11" width="22" height="8" rx="2"/><rect x="102" y="11" width="22" height="8" rx="2"/><rect x="132" y="11" width="22" height="8" rx="2"/><rect x="162" y="11" width="22" height="8" rx="2"/></g></g>
+</svg>
+<div class="sign"><small>Praha 4 – Nusle</small><h1>Nuselské prší</h1></div>
+</header>
+<main class="wrap">
+<section class="table" aria-label="Herní stůl">
+<div class="opps" id="opps"></div>
+<div class="mid"><div class="pile" id="pile"></div><div class="disc" id="disc"></div><div class="state" id="state"></div></div>
+<div class="bar" id="bar" aria-live="polite"></div>
+<div class="hand" id="hand"></div>
+</section>
+<aside class="side">
+<div class="mat" id="mat"></div>
+<div class="panel log"><h2>Co se stalo</h2><ol id="log"></ol></div>
+<details class="panel set"><summary>Nastavení hry</summary>
+<form id="opts">
+<label for="o-bots">Počet soupeřů <select id="o-bots"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<label for="o-level">Obtížnost <select id="o-level"><option value="novacek">Nováček z Folimanky</option><option value="stamgast">Štamgast</option><option value="mistr">Mistr Kandahár</option></select></label>
+<label for="o-rounds">Délka partie <select id="o-rounds"><option value="1">1 kolo</option><option value="3">3 kola</option><option value="5">5 kol</option><option value="10">10 kol</option></select></label>
+<label for="o-hints">Zvýrazňovat povolené karty <input type="checkbox" id="o-hints"></label>
+<label for="o-auto">Hlásit za mě automaticky <input type="checkbox" id="o-auto"></label>
+<label for="o-four">Čtyřbarevné karty <input type="checkbox" id="o-four"></label>
+<button class="btn red" type="submit">Nová partie</button>
+</form></details>
+</aside>
+</main>
+<section class="band">
+<h2>Tahák zvláštních karet</h2>
+<ul class="cheat">
+<li><b>5</b><span>Další líže 3, nebo přebije pětkou</span><small>Nuselské schody: řada se sčítá</small></li>
+<li><b>7</b><span>Další líže 2, nebo přebije sedmičkou</span><small>Pětka a sedmička se nepřebíjejí</small></li>
+<li><b>A</b><span>Další stojí, nebo přebije esem</span><small>Zastávka na náměstí Bratří Synků</small></li>
+<li><b>2</b><span>Otočí směr, ve dvou hrajících stůj</span><small>Tramvajová otočka</small></li>
+<li><b>Q</b><span>Změní barvu, jde skoro na cokoliv</span><small>Herečka z Fidlovačky</small></li>
+<li><b>Ž</b><span>Zrcadlí kartu pod sebou i s účinkem</span><small>Hladina Botiče</small></li>
+<li><b>K♦</b><span>Jen na károvou kartu, ruší její účinek</span><small>Hlásí se „Král Kandahár!“</small></li>
+<li><b>666</b><span>Rychlík: tři šestky naráz</span><small>Metro C v Nuselském mostě</small></li>
+</ul>
+<p class="note">Prototyp podle zadání webu nuselskeprsi.cz. Sporné situace řeší podle návrhů ze zadání: prohrává nejvyšší součet bodů, rychlá dvojka má okno 3 s, žolík smí hrát jako dvojka. Hraje se jen o body.</p>
+</section>
+<div class="modal" id="modal" hidden></div>
+<script>
+{
+const SUITS=['H','D','C','S'],SYM={H:'♥',D:'♦',C:'♣',S:'♠'},SN={H:'srdce',D:'káry',C:'kříže',S:'piky'};
+const RANKS=['2','3','4','5','6','7','8','9','10','J','Q','K','A'],RW={J:'spodek',Q:'dáma',K:'král',A:'eso'};
+const BOTS=[['Pepa z Folimanky',0],['Máňa od Botiče',1],['Franta z Fidlovačky',2],['Jarka ze schodů',3],['Lojza z náměstí',4]];
+const LV={novacek:{n:'Nováček',say:.7,cat:.2,q2:.25,q2t:2600},stamgast:{n:'Štamgast',say:.95,cat:.5,q2:.6,q2t:1600},mistr:{n:'Mistr Kandahár',say:1,cat:.9,q2:.95,q2t:900}};
+let S=null,T=[];
+const UI={sel:null,modal:null,bub:{},flash:'',ft:0,anim:-1,shake:-1};
+const $=id=>document.getElementById(id);
+const rnd=()=>{S.seed=S.seed*16807%2147483647;return (S.seed-1)/2147483646};
+const N=()=>S.players.length,nxt=(p,d=S.dir)=>(p+d+N())%N(),top=()=>S.disc[S.disc.length-1];
+const isKD=c=>c.r==='K'&&c.s==='D';
+const pts=c=>c.r==='JK'?30:c.r==='Q'?(c.s==='H'?50:20):c.r==='A'?11:c.r==='K'?2:c.r==='J'?1:+c.r;
+const lbl=c=>c.r==='JK'?'žolík':c.r+SYM[c.s];
+const kar=k=>k===1?'kartu':k<5?'karty':'karet';
+const nom=k=>k===1?'karta':k>1&&k<5?'karty':'karet';
+const bod=k=>k===1?'bod':k>1&&k<5?'body':'bodů';
+const me=p=>p===0&&!S.players[0].bot;
+const who=p=>me(p)?'Ty':S.players[p].name;
+const vb=(p,a,b)=>me(p)?b:a;
+const short=p=>me(p)?'Ty':S.players[p].name.split(' ')[0];
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function log(t){S.log.unshift(t);if(S.log.length>40)S.log.length=40}
+
+function newMatch(o){
+  const opts=Object.assign({bots:3,level:'stamgast',rounds:5,hints:true,auto:false,four:false},o||{});
+  S={seed:1+Math.floor(Math.random()*2147483645),opts,players:[{name:'Ty',bot:null,av:5,hand:[],losses:0,points:0}],draw:[],disc:[],dir:1,turn:0,dealer:0,pend:null,suit:'H',q2:null,call:null,twoLive:false,start:true,round:0,over:false,done:false,result:null,log:[],lacks:[],ev:[]};
+  for(let i=0;i<opts.bots;i++)S.players.push({name:BOTS[i][0],bot:opts.level,av:BOTS[i][1],hand:[],losses:0,points:0});
+  S.dealer=Math.floor(rnd()*N());
+  newRound();
+}
+function newRound(){
+  Object.assign(S,{round:S.round+1,over:false,result:null,pend:null,q2:null,call:null,twoLive:false,dir:1,start:true});
+  S.lacks=S.players.map(()=>({}));
+  const d=[];let id=0;
+  for(const s of SUITS)for(const r of RANKS)d.push({id:id++,r,s});
+  for(let i=0;i<3;i++)d.push({id:id++,r:'JK',s:null});
+  shuffle(d);
+  S.players.forEach(p=>{p.hand=[]});
+  for(let k=0;k<4;k++)for(let i=1;i<=N();i++)S.players[(S.dealer+i)%N()].hand.push(d.pop());
+  S.draw=d;
+  const c=S.draw.pop(),b=S.draw[0],e={c,r:c.r,s:c.s};
+  S.disc=[e];
+  let m=`Kolo ${S.round}: míchá ${short(S.dealer)}, otočená karta ${lbl(c)}.`;
+  if(c.r==='JK'){let i=0;while(S.draw[i].r==='JK')i++;const x=S.draw[i];e.r=x.r;e.s=x.s;e.j=1;S.suit=x.s;m+=` Žolík převzal ${lbl(x)} ze spodu balíčku, bez účinku.`}
+  else{
+    S.suit=c.s;
+    if(c.r==='Q'){if(b.r!=='JK')S.suit=b.s;m+=` Barvu určila spodní karta: ${SN[S.suit]}.`}
+    else if(['5','7','A','2'].includes(c.r)){
+      const bs=b.r==='JK'?c.s:b.s;
+      if(bs!==c.s){
+        if(c.r==='5')S.pend={t:'draw',k:'5',n:3};
+        else if(c.r==='7')S.pend={t:'draw',k:'7',n:2};
+        else if(c.r==='A'||N()===2)S.pend={t:'skip',k:c.r};
+        else S.dir=-1;
+        m+=' Spodní karta má jinou barvu, účinek platí.';
+      }else m+=' Spodní karta má stejnou barvu, účinek neplatí.';
+    }
+  }
+  S.turn=nxt(S.dealer);
+  log(m);
+}
+function canPlay(c){
+  const t=top(),p=S.pend;
+  if(c.r==='JK')return true;
+  if(p){if(isKD(c)&&t.s==='D')return true;return c.r===p.k}
+  if(isKD(c))return S.suit==='D';
+  if(c.r==='Q'||c.r==='2')return true;
+  return c.s===S.suit||c.r===t.r;
+}
+function validR(cs){
+  if(S.pend||cs.length!==3||cs.some(c=>c.r!=='6'&&c.r!=='JK'))return false;
+  const six=cs.filter(c=>c.r==='6');
+  return six.length>0&&(top().r==='6'||six.some(c=>c.s===S.suit));
+}
+function botR(h){
+  const six=h.filter(c=>c.r==='6').sort((a,b)=>(b.s===S.suit)-(a.s===S.suit)),jk=h.filter(c=>c.r==='JK');
+  const cs=[...six,...jk].slice(0,3);
+  return validR(cs)?cs:null;
+}
+function take(p,k){
+  let g=0;
+  for(let i=0;i<k;i++){
+    if(!S.draw.length){if(S.disc.length<2)break;const t=S.disc.pop();S.draw=shuffle(S.disc.map(e=>e.c));S.disc=[t];log('Dobírací balíček došel, odhozené karty se zamíchaly.')}
+    S.players[p].hand.push(S.draw.pop());g++;
+  }
+  return g;
+}
+function penal(v,miss,by){
+  const g=take(v,miss.length),what=miss.map(x=>x==='last'?'poslední kartu':'krále Kandahára').join(' a ');
+  S.ev.push({p:by,t:'Mám tě!'});
+  if(me(v))log(`${who(by)} chytá tvou nenahlášenou ${what}: lížeš ${g} ${kar(g)} navíc.`);
+  else log(`${me(by)?'Chytáš':who(by)+' chytá'} nenahlášenou ${what}: ${who(v)} líže ${g} ${kar(g)} navíc.`);
+}
+function closeCall(actor){
+  const C=S.call;
+  if(!C||actor===C.who)return;
+  S.call=null;
+  const miss=C.need.filter(x=>!C.said.includes(x));
+  if(!miss.length)return;
+  for(let i=0;i<N();i++){const q=S.players[i];if(i!==C.who&&q.bot&&rnd()<LV[q.bot].cat){penal(C.who,miss,i);return}}
+}
+function apply(p,a){
+  const P=S.players[p];
+  if(S.over)return false;
+  const quick=a.type==='play'&&S.q2&&S.q2.who===p&&p!==S.turn;
+  if(!quick&&p!==S.turn)return false;
+  if(a.type==='draw'){
+    closeCall(p);S.q2=null;S.start=false;S.twoLive=false;
+    if(S.pend&&S.pend.t==='draw'){const g=take(p,S.pend.n);S.pend=null;log(`${who(p)} ${vb(p,'líže','lížeš')} ${g} ${kar(g)}.`)}
+    else if(S.pend){S.pend=null;log(`${who(p)} ${vb(p,'stojí','stojíš')}.`)}
+    else{take(p,1);S.lacks[p][S.suit]=true;log(`${who(p)} ${vb(p,'líže','lížeš')} kartu.`)}
+    S.turn=nxt(p);
+    return true;
+  }
+  const cs=a.ids.map(id=>P.hand.find(c=>c.id===id));
+  if(cs.some(c=>!c))return false;
+  if(quick){if(cs.length!==1||!(cs[0].r==='2'||cs[0].r==='JK')||top().r!=='2')return false}
+  else if(cs.length===3){if(!validR(cs))return false}
+  else if(cs.length!==1||!canPlay(cs[0]))return false;
+  closeCall(p);S.q2=null;S.start=false;
+  P.hand=P.hand.filter(c=>!a.ids.includes(c.id));
+  const t=top(),need=[];
+  if(cs.length===3){
+    const tp=cs.find(c=>c.id===a.top&&c.r==='6')||cs.find(c=>c.r==='6');
+    for(const c of [...cs.filter(c=>c!==tp),tp])S.disc.push(c.r==='JK'?{c,r:'6',s:tp.s,j:1}:{c,r:c.r,s:c.s});
+    S.suit=tp.s;S.twoLive=false;
+    log(`${who(p)} ${vb(p,'hraje','hraješ')} rychlík ${cs.map(lbl).join(', ')}. Navrchu ${lbl(tp)}.`);
+  }else{
+    const c=cs[0],e=c.r==='JK'?{c,r:t.r,s:t.s,j:1}:{c,r:c.r,s:c.s};
+    S.disc.push(e);
+    const live=S.twoLive;S.twoLive=false;
+    let note='';
+    if(isKD(c)&&t.s==='D'){
+      need.push('king');
+      if(S.pend){S.pend=null;note=' Král Kandahár ruší účinek!'}
+      else if(live&&t.r==='2'){S.dir=-S.dir;note=' Král Kandahár ruší otočku, směr se vrací.'}
+    }
+    if(e.r==='5'||e.r==='7'){const add=e.r==='5'?3:2;S.pend={t:'draw',k:e.r,n:(S.pend&&S.pend.t==='draw'?S.pend.n:0)+add};note+=` Další líže ${S.pend.n}.`}
+    else if(e.r==='A'){S.pend={t:'skip',k:'A'};note+=' Další stojí.'}
+    else if(e.r==='2'){
+      if(N()===2){S.pend={t:'skip',k:'2'};note+=' Ve dvou to platí jako eso.'}
+      else{const old=S.dir;S.dir=-S.dir;S.twoLive=true;S.q2={who:nxt(p,old),t0:Date.now()};note+=quick?' Rychlá dvojka vrací směr!':' Směr se otáčí.'}
+    }
+    S.suit=e.r==='Q'?(a.suit||t.s||'H'):e.s;
+    if(e.r==='Q')note+=` Hraje se na ${SN[S.suit]}.`;
+    if(e.s)S.lacks[p][e.s]=false;
+    log(`${who(p)} ${vb(p,'hraje','hraješ')} ${lbl(c)}${c.r==='JK'?` jako ${t.r}${SYM[t.s]}`:''}.${note}`);
+  }
+  if(!P.hand.length){endRound(p);return true}
+  if(P.hand.length===1)need.push('last');
+  if(need.length){
+    S.call={who:p,need,said:[]};
+    if(P.bot){for(const x of need)if(rnd()<LV[P.bot].say){S.call.said.push(x);S.ev.push({p,t:x==='last'?'Poslední!':'Král Kandahár!'})}}
+    else if(S.opts.auto)S.call.said=[...need];
+  }
+  S.turn=nxt(p);
+  return true;
+}
+function endRound(w){
+  S.over=true;S.q2=null;S.call=null;S.pend=null;
+  const rows=S.players.map((q,i)=>({i,pts:q.hand.reduce((s,c)=>s+pts(c),0),cards:q.hand.map(c=>({r:c.r,s:c.s}))}));
+  let mx=-1,lo=-1,i=w;
+  for(let k=1;k<N();k++){i=nxt(i);if(rows[i].pts>mx){mx=rows[i].pts;lo=i}}
+  rows.forEach(r=>{S.players[r.i].points+=r.pts});
+  S.players[lo].losses++;S.dealer=lo;
+  S.result={w,lo,rows};
+  S.done=S.round>=S.opts.rounds;
+  log(`${who(w)} ${vb(w,'vyhrává','vyhráváš')} kolo. ${who(lo)} ${vb(lo,'má','máš')} nejvíc, ${mx} ${bod(mx)}, a ${vb(lo,'míchá','mícháš')}.`);
+}
+function cnt(h,s,ex){return h.filter(c=>c!==ex&&c.s===s).length}
+function suitPick(p,ex){
+  const P=S.players[p],nx=nxt(p);let best='H',bv=-1;
+  for(const s of SUITS){let v=cnt(P.hand,s,ex)*10+P.hand.filter(c=>c!==ex&&c.s===s).reduce((a,c)=>a+pts(c),0)/10;if(P.bot==='mistr'&&S.lacks[nx][s])v+=6;if(v>bv){bv=v;best=s}}
+  return best;
+}
+function botMove(p){
+  const P=S.players[p],L=P.bot,h=P.hand,leg=h.filter(canPlay),R=botR(h),nx=nxt(p),nh=S.players[nx].hand.length;
+  const rTop=()=>R.filter(c=>c.r==='6').sort((a,b)=>cnt(h,b.s)-cnt(h,a.s))[0].id;
+  if(L==='novacek'){
+    if(R&&rnd()<.5)return {type:'play',ids:R.map(c=>c.id),top:rTop()};
+    if(leg.length&&rnd()<.92){const c=leg[Math.floor(rnd()*leg.length)];return {type:'play',ids:[c.id],suit:SUITS[Math.floor(rnd()*4)]}}
+    return {type:'draw'};
+  }
+  let bc=null,bs=-1e9;
+  for(const c of leg){
+    let s=pts(c)*(L==='mistr'?1:.6);const rest=h.length-1,er=c.r==='JK'?top().r:c.r;
+    if(c.r==='JK'&&rest>1)s-=28;
+    if(c.r==='Q'&&rest>1)s-=16;
+    if(c.r==='2')s-=4;
+    if(S.pend){s+=20;if(isKD(c))s+=8}
+    if(['5','7','A'].includes(er)&&nh<=2)s+=L==='mistr'?25:12;
+    if(!['Q','JK','2'].includes(c.r)){s+=cnt(h,c.s,c)*2;if(L==='mistr'&&S.lacks[nx][c.s])s+=8}
+    if(s>bs){bs=s;bc=c}
+  }
+  if(R&&(!bc||bs<40))return {type:'play',ids:R.map(c=>c.id),top:rTop()};
+  if(bc)return {type:'play',ids:[bc.id],suit:suitPick(p,bc)};
+  return {type:'draw'};
+}
+
+const ARROW='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.05-4.95" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M19 3v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const HATS=['<path d="M8 17Q20 5 32 17L36 19H8Z" fill="#6b4a2b"/>','<path d="M7 20Q8 6 20 6T33 20Q28 12 20 12T7 20Z" fill="#c8102e"/><circle cx="20" cy="5" r="4" fill="#c8102e"/>','<rect x="12" y="1" width="16" height="15" rx="2" fill="#1b1b1b"/><rect x="7" y="15" width="26" height="4" rx="2" fill="#1b1b1b"/><rect x="12" y="11" width="16" height="3" fill="#c8102e"/>','<ellipse cx="19" cy="12" rx="13" ry="6" fill="#1f6fb2"/><circle cx="20" cy="6" r="2" fill="#1f6fb2"/>','<path d="M9 16Q9 6 20 6T31 16Z" fill="#b3122e"/><rect x="8" y="15" width="26" height="4" rx="2" fill="#2a2a2a"/><circle cx="20" cy="11" r="2.4" fill="#f2c94c"/>','<path d="M9 18Q10 6 20 6T31 18Q26 11 20 12T9 18Z" fill="#4a3426"/>'];
+function av(k){
+  const bg=['#e9d3a8','#f1c6b5','#d9e2c9','#cfe0ee','#f3d1a0','#e6d6c6'],coat=['#7a4b2a','#c8102e','#222','#1f6fb2','#b3122e','#2f6b4f'];
+  const tash=k===0||k===2?'<path d="M15.5 25.5Q20 23.5 24.5 25.5" stroke="#5a3a22" stroke-width="2" fill="none" stroke-linecap="round"/>':'';
+  return `<svg class="av" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="${bg[k]}"/><path d="M8 40Q20 30 32 40Z" fill="${coat[k]}"/><circle cx="20" cy="22" r="10" fill="#f3d2b3"/><circle cx="16.5" cy="22" r="1.3" fill="#2a1c10"/><circle cx="23.5" cy="22" r="1.3" fill="#2a1c10"/><path d="M16 27.5Q20 30 24 27.5" stroke="#2a1c10" stroke-width="1.4" fill="none" stroke-linecap="round"/>${tash}${HATS[k]}</svg>`;
+}
+function art(r){
+  if(r==='JK')return '<svg class="art" viewBox="0 0 40 40" fill="none" stroke-width="3.2" stroke-linecap="round"><path d="M3 13q6-6 12 0t12 0t12 0"/><path d="M3 22q6-6 12 0t12 0t12 0"/><path d="M3 31q6-6 12 0t12 0t12 0" opacity=".45"/></svg>';
+  if(r==='K')return '<svg class="art" viewBox="0 0 40 40" stroke="none"><path d="M6 30L8 11l7 9 5-13 5 13 7-9 2 19z"/><rect x="6" y="32" width="28" height="4" rx="1"/></svg>';
+  if(r==='Q')return '<svg class="art" viewBox="0 0 40 40"><circle cx="20" cy="25" r="9" fill="none" stroke-width="3"/><path d="M11 15l3-9 6 6 6-6 3 9z" stroke="none"/></svg>';
+  return '<svg class="art" viewBox="0 0 40 40"><circle cx="20" cy="26" r="9" fill="none" stroke-width="3"/><path d="M9 19Q20 5 31 19z" stroke="none"/><rect x="8" y="18" width="26" height="3" rx="1.5" stroke="none"/></svg>';
+}
+function cardHTML(c,cls,el,attrs){
+  el=el||'div';
+  const k=c.r==='JK'?'jk':'c'+c.s;
+  let mid;
+  if(c.r==='JK')mid=art('JK')+'<span class="tag jt">Žolík</span>';
+  else if(['J','Q','K'].includes(c.r))mid=art(c.r)+(isKD(c)?'<span class="tag">Kandahár</span>':'');
+  else mid=`<span class="pip">${SYM[c.s]}</span>`;
+  const ix=c.r==='JK'?'<span class="ix">Ž</span><span class="ix b">Ž</span>':`<span class="ix">${c.r}<i>${SYM[c.s]}</i></span><span class="ix b">${c.r}<i>${SYM[c.s]}</i></span>`;
+  return `<${el} class="card ${k} r${c.r} ${cls||''}" ${attrs||''}>${ix}${mid}</${el}>`;
+}
+const aria=c=>c.r==='JK'?'žolík':`${RW[c.r]||c.r} ${SN[c.s]}`;
+const btn=(a,l,cls,dis,v)=>`<button type="button" class="btn ${cls||''}" data-act="${a}"${v?` data-v="${v}"`:''}${dis?' disabled':''}>${l}</button>`;
+function tally(k){
+  let s='';const w=Math.max(28,Math.ceil(k/5)*28);
+  for(let i=0;i<k;i++){const x=Math.floor(i/5)*28+4,j=i%5;s+=j<4?`<line x1="${x+j*5}" y1="3" x2="${x+j*5}" y2="19"/>`:`<line x1="${x-3}" y1="16" x2="${x+19}" y2="6"/>`}
+  return `<svg class="tal" viewBox="0 0 ${w} 22" width="${w}" height="22" role="img" aria-label="${k}× míchal">${s}</svg>`;
+}
+const order=c=>c.r==='JK'?99:SUITS.indexOf(c.s)*20+RANKS.indexOf(c.r);
+function fitHand(){
+  const he=$('hand'),f=he.querySelector('.card');if(!f)return;
+  const k=he.children.length,cw=f.offsetWidth,W=he.clientWidth-14;
+  he.style.setProperty('--ov',(k>1?Math.max(-cw*.72,Math.min(6,(W-k*cw)/(k-1))):0)+'px');
+}
+function render(){
+  const H=S.players[0],t=top(),p=S.pend,now=Date.now();
+  document.documentElement.classList.toggle('four',!!S.opts.four);
+  $('opps').innerHTML=S.players.map((q,i)=>{
+    if(!i)return '';
+    const k=q.hand.length,b=UI.bub[i]&&UI.bub[i].until>now?`<span class="bub">${UI.bub[i].t}</span>`:'';
+    return `<div class="opp${i===S.turn&&!S.over?' on':''}" title="${q.name}">${av(q.av)}<b>${q.name.split(' ')[0]}</b><span class="meta">${k} ${nom(k)}</span><span class="minis">${'<i></i>'.repeat(Math.min(k,9))}</span>${b}</div>`;
+  }).join('');
+  $('pile').innerHTML=`<div class="stack">${S.draw.length?'<div class="card back" aria-hidden="true"></div>':'<div class="card empty"></div>'}<span>${S.draw.length} v balíčku</span></div>${S.start&&S.draw.length?`<div class="peek">${cardHTML(S.draw[0],'mini')}<span>spodní karta</span></div>`:''}`;
+  const ds=S.disc.slice(-4);
+  $('disc').innerHTML=ds.map((e,k)=>{const last=k===ds.length-1,rot=(e.c.id*37%15)-7;return cardHTML(e.c,last&&e.c.id!==UI.anim?'new':'','div',`style="transform:rotate(${rot}deg) translateX(${(k-ds.length+1)*4}px)"`)}).join('')+(t.j?`<span class="as">jako ${t.r}${SYM[t.s]}</span>`:'');
+  UI.anim=t.c.id;
+  $('state').innerHTML=`<div class="suit c${S.suit}"><b>${SYM[S.suit]}</b><span>hraje se<br>na ${SN[S.suit]}</span></div>${p?`<div class="eff">${p.t==='draw'?`Lízání ${p.n}`:'Stůj!'}</div>`:''}<div class="dir${S.dir<0?' ccw':''}">${ARROW}<span>${S.dir>0?'po směru':'proti směru'} · kolo ${S.round}/${S.opts.rounds}</span></div>`;
+  const myT=S.turn===0&&!S.over&&!UI.modal,myQ=!!(S.q2&&S.q2.who===0&&!S.over),c=S.call,miss=c?c.need.filter(x=>!c.said.includes(x)):[];
+  let msg='',bs='';
+  if(UI.sel){msg='Vyber tři karty na rychlík: šestky a nejvýš dva žolíky.';bs+=btn('rgo','Vyložit rychlík','red',!validR(UI.sel.map(id=>H.hand.find(x=>x.id===id))))+btn('rcancel','Zrušit')}
+  else if(myQ){msg=`Rychlá dvojka! Hoď dvojku dřív, než zahraje ${who(S.turn)}.`;bs+=`<span class="timer"><i style="animation-delay:-${Math.min(3000,now-S.q2.t0)}ms"></i></span>`}
+  else if(myT){
+    msg=p?(p.t==='draw'?`Lízni ${p.n} ${kar(p.n)}, nebo přebij ${p.k==='5'?'pětkou':'sedmičkou'}.`:`Stůj, nebo přebij ${p.k==='A'?'esem':'dvojkou'}.`):`Jsi na tahu: přilož ${SN[S.suit]} ${SYM[S.suit]} nebo ${t.r}.`;
+    if(p&&t.s==='D'&&H.hand.some(isKD))msg+=' Máš krále Kandahára!';
+    bs+=btn('draw',p?(p.t==='draw'?`Líznout ${p.n}`:'Stojím'):'Líznout','');
+    if(!p&&botR(H.hand))bs+=btn('rych','Rychlík');
+  }else if(!S.over)msg=`Na tahu: ${who(S.turn)}.`;
+  if(c&&c.who===0)for(const x of miss)bs+=btn('say',x==='last'?'Poslední!':'Král Kandahár!','red pulse',false,x);
+  if(c&&c.who!==0&&miss.length)bs+=btn('catch',`Chytit: ${short(c.who)}!`,'red pulse');
+  $('bar').innerHTML=`<div class="msg">${UI.flash?`<em>${UI.flash}</em>`:''}${msg}</div>${bs}`;
+  $('hand').innerHTML=[...H.hand].sort((a,b)=>order(a)-order(b)).map(c=>{
+    const ok=UI.sel?(c.r==='6'||c.r==='JK'):myQ?(c.r==='2'||c.r==='JK'):myT&&canPlay(c);
+    const act=UI.sel||myQ||myT,cls=(S.opts.hints&&ok?'ok':'')+(UI.sel&&UI.sel.includes(c.id)?' sel':'')+(UI.shake===c.id?' shake':'')+(S.opts.hints&&act&&!ok?' no':'');
+    return cardHTML(c,cls,'button',`type="button" data-act="card" data-v="${c.id}" aria-label="${aria(c)}"`);
+  }).join('');
+  fitHand();
+  $('mat').innerHTML=`<h2>Tácek</h2><p class="mt">Čárka za každé míchání · ${LV[S.opts.level].n}</p>${S.players.map((q,i)=>`<div class="mrow${i===S.turn&&!S.over?' on':''}"><span>${short(i)}</span>${tally(q.losses)}<span class="num">${q.points} ${bod(q.points)}</span></div>`).join('')}`;
+  $('log').innerHTML=S.log.slice(0,10).map(x=>`<li>${x}</li>`).join('');
+  const mh=modalHTML(),mo=$('modal'),was=!mo.hidden;
+  mo.innerHTML=mh;mo.hidden=!mh;
+  if(mh&&!was){const f=mo.querySelector('button');if(f)f.focus()}
+}
+function modalHTML(){
+  if(S.over){
+    const R=S.result;
+    const rows=R.rows.map(r=>`<tr class="${r.i===R.w?'win':''}${r.i===R.lo?' lose':''}"><td>${short(r.i)}${r.i===R.w?' · vítěz':''}${r.i===R.lo?' · míchá':''}</td><td class="hc">${r.cards.map(c=>c.r==='JK'?'<span class="jk">Ž</span>':`<span class="c${c.s}">${c.r}${SYM[c.s]}</span>`).join('')||'–'}</td><td class="num">${r.pts}</td><td class="num">${S.players[r.i].losses}</td></tr>`).join('');
+    let fin='';
+    if(S.done){const st=S.players.map((q,i)=>({q,i})).sort((a,b)=>a.q.losses-b.q.losses||a.q.points-b.q.points);fin=`<p><b>${me(st[0].i)?'Vyhráváš celou partii!':`Partii vyhrává ${st[0].q.name}.`}</b> Nejméně čárek na tácku, při shodě rozhodují body.</p>`}
+    return `<div class="dlg res" role="dialog" aria-label="Konec kola"><h2>${me(R.w)?'Vyhráváš kolo!':`${who(R.w)} vyhrává kolo`}</h2><p>${me(R.lo)?'Máš nejvíc bodů, mícháš další kolo.':`${who(R.lo)} má nejvíc bodů a míchá další kolo.`}</p><div class="scroll"><table><thead><tr><th>Hráč</th><th>Karty v ruce</th><th class="num">Body</th><th class="num">Čárky</th></tr></thead><tbody>${rows}</tbody></table></div>${fin}${btn(S.done?'new':'next',S.done?'Nová partie':'Další kolo','red')}</div>`;
+  }
+  const m=UI.modal;if(!m)return '';
+  if(m.t==='suit')return `<div class="dlg" role="dialog" aria-label="Volba barvy"><h2>${m.jk?'Žolík jako dáma':'Dáma'} mění barvu</h2><p>Na jakou barvu se bude hrát?</p><div class="suits">${SUITS.map(s=>`<button type="button" class="sbtn c${s}" data-act="suit" data-v="${s}"><b>${SYM[s]}</b>${SN[s]}</button>`).join('')}</div>${btn('mclose','Zpět','ghost')}</div>`;
+  return `<div class="dlg" role="dialog" aria-label="Rychlík"><h2>Rychlík: co nechat navrchu?</h2><p>Barva vrchní šestky platí pro dalšího hráče.</p><div class="suits">${m.six.map(id=>{const c=S.players[0].hand.find(x=>x.id===id);return `<button type="button" class="sbtn c${c.s}" data-act="rtop" data-v="${id}"><b>6${SYM[c.s]}</b>${SN[c.s]}</button>`}).join('')}</div>${btn('mclose','Zpět','ghost')}</div>`;
+}
+function say(p,t){if(me(p))flash(t);else{UI.bub[p]={t,until:Date.now()+2200};setTimeout(render,2300)}}
+function flash(t){UI.flash=t;render();clearTimeout(UI.ft);UI.ft=setTimeout(()=>{UI.flash='';render()},1900)}
+function doAct(p,a){
+  S.ev=[];
+  if(!apply(p,a)){if(S.players[p].bot&&p===S.turn&&a.type!=='draw')return doAct(p,{type:'draw'});return false}
+  UI.sel=null;UI.modal=null;
+  for(const e of S.ev)say(e.p,e.t);
+  tick();
+  return true;
+}
+function tick(){
+  T.forEach(clearTimeout);T=[];
+  render();
+  if(S.over)return;
+  const p=S.turn,P=S.players[p],c=S.call;
+  if(S.q2){
+    const e=S.q2.who,E=S.players[e];
+    if(E.bot){
+      const card=E.hand.find(x=>x.r==='2')||(E.bot==='mistr'?E.hand.find(x=>x.r==='JK'):null);
+      if(card&&rnd()<LV[E.bot].q2)T.push(setTimeout(()=>{if(S.q2&&S.q2.who===e&&!S.over){say(e,'Rychlá dvojka!');doAct(e,{type:'play',ids:[card.id]})}},LV[E.bot].q2t*(.8+rnd()*.4)));
+    }else T.push(setTimeout(()=>{if(S.q2&&S.q2.who===0){S.q2=null;render()}},Math.max(0,3000-(Date.now()-S.q2.t0))));
+  }
+  if(P.bot){
+    let d=1000+rnd()*900;
+    if(c&&me(c.who)&&c.need.some(x=>!c.said.includes(x)))d=Math.max(d,2600);
+    if(S.q2&&me(S.q2.who))d=1700+rnd()*1000;
+    T.push(setTimeout(()=>{if(!S.over&&S.turn===p)doAct(p,botMove(p))},d));
+  }
+}
+function onCard(id){
+  if(S.over)return;
+  const H=S.players[0],c=H.hand.find(x=>x.id===id);if(!c)return;
+  if(UI.sel){if(c.r==='6'||c.r==='JK'){const i=UI.sel.indexOf(id);if(i>=0)UI.sel.splice(i,1);else if(UI.sel.length<3)UI.sel.push(id)}return render()}
+  if(S.q2&&S.q2.who===0&&S.turn!==0){if(c.r==='2'||c.r==='JK')doAct(0,{type:'play',ids:[id]});else nope(id,'Teď můžeš hodit jen dvojku.');return}
+  if(S.turn!==0)return nope(id,'Teď nejsi na tahu.');
+  if(!canPlay(c))return nope(id,'Tuhle kartu teď zahrát nemůžeš.');
+  if((c.r==='JK'?top().r:c.r)==='Q'){UI.modal={t:'suit',id,jk:c.r==='JK'};return render()}
+  doAct(0,{type:'play',ids:[id]});
+}
+function nope(id,t){UI.shake=id;flash(t);setTimeout(()=>{UI.shake=-1},400)}
+function syncForm(){const o=S.opts;$('o-bots').value=String(o.bots);$('o-level').value=o.level;$('o-rounds').value=String(o.rounds);$('o-hints').checked=o.hints;$('o-auto').checked=o.auto;$('o-four').checked=o.four}
+function startNew(){
+  newMatch({bots:+$('o-bots').value,level:$('o-level').value,rounds:+$('o-rounds').value,hints:$('o-hints').checked,auto:$('o-auto').checked,four:$('o-four').checked});
+  Object.assign(UI,{sel:null,modal:null,bub:{},flash:''});
+  tick();
+}
+document.addEventListener('click',e=>{
+  const el=e.target.closest('[data-act]');if(!el||el.disabled)return;
+  const a=el.dataset.act,v=el.dataset.v,H=S.players[0];
+  if(a==='card')return onCard(+v);
+  if(a==='draw'){if(S.turn===0&&!S.over)doAct(0,{type:'draw'});return}
+  if(a==='rych'){UI.sel=[];return render()}
+  if(a==='rcancel'){UI.sel=null;return render()}
+  if(a==='rgo'){const cs=UI.sel.map(id=>H.hand.find(x=>x.id===id));if(!validR(cs))return;const six=cs.filter(x=>x.r==='6');if(six.length>1){UI.modal={t:'rtop',ids:[...UI.sel],six:six.map(x=>x.id)};return render()}return doAct(0,{type:'play',ids:cs.map(x=>x.id),top:six[0].id})}
+  if(a==='rtop'){const m=UI.modal;return doAct(0,{type:'play',ids:m.ids,top:+v})}
+  if(a==='suit'){const m=UI.modal;return doAct(0,{type:'play',ids:[m.id],suit:v})}
+  if(a==='mclose'){UI.modal=null;return render()}
+  if(a==='say'){const c=S.call;if(c&&c.who===0&&!c.said.includes(v)){c.said.push(v);flash(v==='last'?'Hlásíš: Poslední!':'Hlásíš: Král Kandahár!')}return}
+  if(a==='catch'){const c=S.call;if(!c||c.who===0)return;const miss=c.need.filter(x=>!c.said.includes(x));if(!miss.length)return;S.call=null;S.ev=[];penal(c.who,miss,0);return flash('Mám tě!')}
+  if(a==='next'){newRound();return tick()}
+  if(a==='new')return startNew();
+});
+$('opts').addEventListener('submit',e=>{e.preventDefault();startNew()});
+for(const k of ['hints','auto','four'])$('o-'+k).addEventListener('change',e=>{S.opts[k]=e.target.checked;render()});
+const ro=new ResizeObserver(()=>fitHand());ro.observe($('hand'));
+{
+  let h='',x=-10,s=7;const r=()=>{s=s*16807%2147483647;return s/2147483647};
+  while(x<1210){
+    const w=48+Math.floor(r()*46),ht=54+Math.floor(r()*56),y=208-ht,cl=r()<.5?'h1':'h2';
+    h+=`<rect class="${cl}" x="${x}" y="${y}" width="${w}" height="${ht}"/>`;
+    h+=r()<.55?`<path class="roof" d="M${x-3} ${y}L${x+w/2} ${y-14-Math.floor(r()*12)}L${x+w+3} ${y}Z"/>`:`<rect class="roof" x="${x-2}" y="${y-5}" width="${w+4}" height="6"/>`;
+    h+=`<rect x="${x+6}" y="${y+8}" width="${w-12}" height="${ht-22}" fill="url(#win)"/>`;
+    x+=w+2;
+  }
+  $('houses').innerHTML=h;
+}
+window.npTest=(games=60)=>{
+  const keep=S,st={kola:0,tahy:0,lizy:0,rychle2:0,rychliky:0,kandahar:0,chyby:[]};
+  for(let g=0;g<games;g++){
+    newMatch({bots:1+g%5,level:['novacek','stamgast','mistr'][g%3],rounds:3});
+    S.players[0].bot='mistr';
+    let k=0;
+    while(k++<4000){
+      if(S.over){st.kola++;if(S.done)break;newRound();continue}
+      const tot=S.draw.length+S.disc.length+S.players.reduce((a,q)=>a+q.hand.length,0);
+      if(tot!==55){st.chyby.push('počet karet '+tot);break}
+      S.ev=[];
+      if(S.q2){const e=S.q2.who,c=S.players[e].hand.find(x=>x.r==='2');if(c&&rnd()<.5){if(!apply(e,{type:'play',ids:[c.id]}))st.chyby.push('rychlá dvojka odmítnuta');st.rychle2++;continue}}
+      const p=S.turn,a=botMove(p),c0=a.ids&&S.players[p].hand.find(x=>x.id===a.ids[0]);
+      if(a.ids&&a.ids.length===3)st.rychliky++;
+      if(c0&&isKD(c0)&&S.pend)st.kandahar++;
+      if(!apply(p,a)){st.chyby.push('neplatný tah '+JSON.stringify(a));break}
+      a.type==='play'?st.tahy++:st.lizy++;
+    }
+    if(k>=4000)st.chyby.push('zaseknutá hra');
+  }
+  S=keep;tick();
+  return st;
+};
+window.claude?.hot?.snapshot?.(()=>S);
+const boot=d=>{if(d&&d.players&&d.draw){S=d;S.q2=null}else newMatch();syncForm();tick()};
+if(window.claude?.hot?.ready)window.claude.hot.ready(boot);else boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

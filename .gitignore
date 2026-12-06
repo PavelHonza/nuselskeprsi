@@ -1,0 +1,12 @@
+# OS a editory
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Office dočasné soubory
+~$*
+
+# Lokální nastavení Claude
+.claude/settings.local.json
