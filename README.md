@@ -9,7 +9,13 @@ Klikací prototyp webu. Na první obrazovce jsou hned pravidla, hra je jen dopl�
 
 Obě stránky mají světlý vzhled: papírové pozadí, kresba tuší s jemnými akvarelovými výplněmi, tramvajová červená jen jako akcent. Světlé zůstávají i při tmavém režimu systému.
 
-Online verze, soukromá, dokud ji nenasdílíte: https://claude.ai/artifact/YajoVtPboFmqWRCkBjqQhr
+**Veřejná verze:** https://pavelhonza.github.io/nuselskeprsi/ – GitHub Pages ji servíruje z větve `gh-pages`, která obsahuje jen složku `web/`. Po změně ve `web/` a commitu do `main` web aktualizujete z kořene repozitáře příkazem:
+
+```powershell
+git subtree push --prefix web origin gh-pages
+```
+
+Soukromá kopie v Claude: https://claude.ai/artifact/YajoVtPboFmqWRCkBjqQhr
 
 ## Spuštění
 
