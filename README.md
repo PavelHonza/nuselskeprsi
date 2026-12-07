@@ -2,6 +2,8 @@
 
 Nuselské prší je karetní hra z pražských Nuslí, varianta klasického prší pro francouzské karty se žolíky. Tento repozitář je především domovem jejích **oficiálních pravidel**. Hra proti počítači je jen doplňková varianta, viz [Další obsah repozitáře](#další-obsah-repozitáře).
 
+**Pravidla online:** https://pavelhonza.github.io/nuselskeprsi/
+
 **Obsah pravidel**
 
 1. [Cíl hry a rozdání](#1-cíl-hry-a-rozdání)
