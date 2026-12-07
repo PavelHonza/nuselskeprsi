@@ -4,7 +4,7 @@
     {
       "name": "prototyp",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8765", "-d", "prototyp"],
+      "runtimeArgs": ["-m", "http.server", "8765", "-d", "varianty/hra-proti-pocitaci"],
       "port": 8765
     }
   ]
