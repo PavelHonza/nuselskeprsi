@@ -4,48 +4,49 @@ Dec 6, 2026 · @Honza Pavel
 
 ## Shrnutí
 
-Web nuselskeprsi.cz představí karetní hru Nuselské prší jako kreslenou procházku Nuslemi a nabídne ji rovnou zahrát v prohlížeči. Stojí na třech pilířích:
+Web nuselskeprsi.cz je především domovem oficiálních pravidel karetní hry Nuselské prší, nakreslených jako procházka Nuslemi. Úvodní stránkou jsou rovnou pravidla a všech 9 kapitol je vidět hned bez kliknutí. Web stojí na dvou pilířích, hra je jen volitelný doplněk:
 
-- **Pravidla jako infografika.** Každá kapitola pravidel má své nuselské místo a postavu, například Nuselský most, Botič nebo Divadlo Na Fidlovačce.
-- **Kreslená grafika Nuslí.** Ručně kreslené panorama čtvrti, ze kterého je poskládaný celý web, plus vlastní dvorní karty a rub balíčku.
-- **Hra online.** Proti počítači ve třech obtížnostech a s přáteli přes odkaz (2–6 hráčů), na mobilu i počítači, bez registrace.
+- **Pravidla jako infografika na úvodní stránce.** Každá kapitola pravidel má své nuselské místo a postavu, například Nuselský most, Botič nebo Divadlo Na Fidlovačce.
+- **Světlá kreslená grafika Nuslí.** Ručně kreslené panorama čtvrti lehkou tušovou linkou se světlými akvarelovými plochami na krémovém papíře, plus vlastní dvorní karty a rub balíčku.
+- **Volitelně: hra online.** Doplněk za vedlejším odkazem „Zahrát si – varianta“. Proti počítači ve třech obtížnostech jako volitelný modul, s přáteli přes odkaz (2–6 hráčů) až v případné pozdější fázi.
 
 Zdrojem pravidel je dokument „Nuselské prší – Oficiální pravidla hry“ (9 kapitol). Hraje se jen o body, bez peněz a sázek. Dostupnost domény nuselskeprsi.cz je potřeba ověřit a doménu zaregistrovat.
 
 ## Cíle a cílové skupiny
 
-Web má nováčka naučit Nuselské prší do 5 minut a partě umožnit rozehrát hru do 30 sekund od otevření odkazu.
+Web má nováčka naučit Nuselské prší do 5 minut a u stolu rozhodnout každý spor podle oficiálních pravidel. Hra online je jen volitelný doplněk.
 
-1. **Naučit hru.** Infografika a výuková hra provedou nováčka pravidly do 5 minut.
-2. **Hrát bez překážek.** Bez instalace a registrace, z odkazu poslaného přes WhatsApp nebo Messenger.
-3. **Rozhodovat spory.** Web je referenční zdroj oficiálních pravidel s datem verze, na který se u stolu odkazuje.
-4. **Propojit hru s Nuslemi.** Web funguje i jako pozvánka do čtvrti a lokální suvenýr.
+1. **Naučit hru.** Infografika na úvodní stránce provede nováčka pravidly do 5 minut, bez jediného kliknutí navíc.
+2. **Rozhodovat spory.** Web je referenční zdroj oficiálních pravidel s datem verze, na který se u stolu odkazuje.
+3. **Propojit hru s Nuslemi.** Web funguje i jako pozvánka do čtvrti a lokální suvenýr.
+4. **Volitelně si zahrát.** Pokud vznikne herní varianta, poběží bez instalace a registrace. Hra s přáteli z odkazu přes WhatsApp nebo Messenger přijde až v pozdější fázi.
 
 | Skupina | Co hledá | Co jí web dá |
 | --- | --- | --- |
-| Parta, která Nuselské prší už hraje | rozhodnutí sporu, hru na dálku | přehledná pravidla, soukromá herní místnost přes odkaz |
-| Hráči klasického prší | co je tady jinak | srovnání „co je jinak“, výuková hra |
+| Parta, která Nuselské prší už hraje | rozhodnutí sporu, hru na dálku | přehledná pravidla po ruce u stolu, později volitelně herní místnost přes odkaz |
+| Hráči klasického prší | co je tady jinak | srovnání „co je jinak“ hned na úvodní stránce |
 | Místní z Nuslí (Praha 2 a 4) | lokální identitu, zábavu | kreslená mapa, příběhy míst |
-| Hráči karetních her online | rychlou partii | hra proti počítači bez registrace |
+| Hráči karetních her online | rychlou partii | volitelná hra proti počítači bez registrace |
 
-Úspěch se měří počtem dohraných her, dokončených výukových her a sdílených herních místností.
+Úspěch se měří počtem návštěv pravidel, dočtení až ke kapitole o bodování a stažení PDF a taháku. S volitelnou hrou přibude počet dohraných her a sdílených místností.
 
 ## Struktura webu
 
-> *Diagram: mapa stránek · 8 stránek, žebříček až ve fázi 2 – k vidění v online verzi zadání.*
+> *Diagram: mapa stránek · úvod = pravidla, hra a žebříček jsou volitelné – k vidění v online verzi zadání.*
 
-Každá stránka má v záhlaví výřez panoramatu Nuslí a tlačítko Hrát. Každé zastavení na stránce Pravidla vede tlačítkem „Vyzkoušej si“ přímo na herní stůl s připravenou situací.
+Úvodní stránkou jsou rovnou pravidla, bez vstupní stránky či rozcestníku a jen s úzkým záhlavím s výřezem panoramatu Nuslí. Pokud vznikne hra, vede na ni jen vedlejší, zřetelně popsaný odkaz „Zahrát si – varianta“ v záhlaví a na konci pravidel. Tlačítko „Vyzkoušej si“ u zastavení pak otevře herní stůl s připravenou situací.
 
 ## Vizuální styl a kreslená grafika Nuslí
 
-Celý web stojí na jednom ručně kresleném panoramatu Nuselského údolí. Každé pravidlo v něm má své místo a postavu.
+Web je světlý a vzdušný: lehká tušová linka a jemné akvarelové plochy na krémovém papíře. Kresba pravidla doprovází, nikdy je nepřekrývá. Základem je jedno ručně kreslené panorama Nuselského údolí, kde má každé pravidlo své místo a postavu.
 
 ### Styl
 
-- **Kresba.** Tuš nebo linka s akvarelovou či risografickou plochou. Teplá, s humorem, ne dětská. Ilustrátor dodá 2–3 stylové skici na výběr.
-- **Barvy.** Karetní červená a černá, krémový papír jako podklad, tramvajová červená, modrá Botiče, zelená Folimanky.
+- **Kresba.** Lehká ručně kreslená tušová linka se světlými, průsvitnými akvarelovými plochami a hodně volného papíru. Teplá, s humorem, ne dětská. Ilustrátor dodá 2–3 stylové skici na výběr.
+- **Barvy.** Podklad je světlý papír nebo krém, tramvajová červená, modrá Botiče a zelená Folimanky jen jako světlé lazury. Žádné tmavé dřevo ani tmavě zelené sukno, ani na herním stole. Karetní červená a černá zůstávají syté jen na kartách a v textu kvůli kontrastu WCAG AA.
+- **První obrazovka patří pravidlům.** Infografika s 9 kapitolami zabere většinu první obrazovky na mobilu 375 px i na desktopu. Panorama je jen úzký pruh v záhlaví nebo světlý podklad, žádný velký úvodní obrázek.
 - **Písmo.** Titulkové plakátové nebo ručně psané a čitelné bezpatkové pro text. Obě s plnou českou diakritikou.
-- **Noční Nusle.** Varianta panoramatu pro tmavý režim s rozsvícenými lampami a okny hospod (může počkat do fáze 2).
+- **Světlý režim je výchozí.** Tmavý režim je nanejvýš volitelný a může přijít později, případně s noční variantou panoramatu s rozsvícenými lampami a okny hospod.
 
 ### Dodávky ilustrací
 
@@ -54,7 +55,7 @@ Celý web stojí na jednom ručně kresleném panoramatu Nuselského údolí. Ka
 | Panorama Nuselského údolí | Pohled od Vyšehradu: Nuselský most s metrem uvnitř, Botič, Folimanka, náměstí Bratří Synků s tramvajemi, Divadlo Na Fidlovačce, Nuselské schody, hospoda s hráči | SVG po vrstvách pro parallax a klikací body, WebP 2× |
 | Mobilní panorama | Stejná místa přeskládaná na výšku, ne zmenšenina | SVG, WebP 2× |
 | Scény pravidel | 9 samostatných scén, jedna na kapitolu pravidel | SVG |
-| Postavy | Král Kandahár (maskot), Dáma z Fidlovačky, Žolík, 3 boti a 6 avatarů hráčů | SVG, pózy pro výhru a prohru |
+| Postavy | Král Kandahár (maskot), Dáma z Fidlovačky, Žolík; s volitelnou hrou i 3 boti a 6 avatarů hráčů | SVG, pózy pro výhru a prohru |
 | Karty | Rub balíčku s motivem Nuslí, 12 dvorních karet (J, Q, K ve 4 barvách), 3 žolíci. Číselné karty klasické, jednotným písmem | SVG |
 | Ikony efektů | +3, +2, stůj, otočka, změna barvy, zrcadlo, rychlík, hlášení, trest | SVG |
 | Doplňky | Obrázky pro sdílení 1200×630, favicon, ikona aplikace | PNG, SVG |
@@ -65,7 +66,7 @@ Celý web stojí na jednom ručně kresleném panoramatu Nuselského údolí. Ka
 | --- | --- | --- |
 | Král Kandahár (K♦) | Maskot webu, pohádkový král Nuslí | Ryze nuselské hlášení |
 | Dvojka – otočení směru | Tramvajová otočka | Tramvaj se otočí a jede zpátky |
-| Eso – stůj | Zastávka na náměstí Bratří Synků | Na zastávce se stojí |
+| Eso – stůj, nebo přebij esem | Zastávka na náměstí Bratří Synků | Na zastávce se stojí |
 | Dáma – změna barvy | Herečka z Divadla Na Fidlovačce | Převlékne kostým, změní barvu |
 | Žolík – zrcadlo | Hladina Botiče | Voda zrcadlí, co je nad ní |
 | Pětka a sedmička – řada lízání | Nuselské schody | Řada se sčítá schod po schodu |
@@ -83,9 +84,11 @@ Celý web stojí na jednom ručně kresleném panoramatu Nuselského údolí. Ka
 
 ## Infografika pravidel
 
-Stránka Pravidla je procházka Nuslemi: 9 zastavení odpovídá 9 kapitolám oficiálních pravidel. Každé zastavení má scénu, krátký text do 60 slov, animovaný příklad a tlačítko „Vyzkoušej si“, které spustí tu situaci ve hře.
+Infografika pravidel je sama úvodní stránka webu, ne samostatná podstránka. Je to procházka Nuslemi: 9 zastavení odpovídá 9 kapitolám oficiálních pravidel. Každé zastavení má scénu, krátký text do 60 slov a animovaný příklad.
 
-Nad procházkou stojí dva rychlé bloky:
+**První obrazovka bez kliknutí.** Hned pod úzkým záhlavím je přehled všech 9 kapitol: číslo, nuselské místo a jedna věta pravidla. Na mobilu 375 px jde o kompaktní seznam 9 řádků, na desktopu o pás panoramatu s 9 očíslovanými zastaveními. Před přehledem není žádný banner ani rozcestník a klepnutí na kapitolu jen posune na její podrobné zastavení.
+
+Pod přehledem kapitol, ještě před podrobnými zastaveními, stojí dva rychlé bloky:
 
 - **Nuselské prší za 60 sekund.** Čtyři kroky: rozdej 4 karty, přikládej barvu nebo hodnotu, pozor na zvláštní karty, zbav se všech karet.
 - **Co je jinak než v klasickém prší.** Pětka za 3 karty, žolík jako zrcadlo, dvojka otáčí směr, Král Kandahár, rychlík, rychlá dvojka a bodování na konci kola.
@@ -95,7 +98,7 @@ Nad procházkou stojí dva rychlé bloky:
 | 1 | Cíl hry a rozdání | 55 karet = 52 + 3 žolíci, 4 karty každému, 4 barvy, kárám se říká kandaháry | animace rozdání |
 | 2 | První otočená karta | rozhodovací strom: horní karta proti spodní kartě balíčku, zvlášť dáma a žolík | přepínání scénářů, např. 7♥ nad károu a 7♥ nad srdcem |
 | 3 | Běžný tah | barva nebo hodnota; když nemáš, lízneš 1 kartu a tah končí | mini hádanka „co můžeš zahrát?“ |
-| 4 | Zvláštní karty | mřížka 6 karet s ikonou účinku; pětka nepřebíjí sedmičku | otočení karty ukáže účinek a příklad |
+| 4 | Zvláštní karty | mřížka 6 karet s ikonou účinku; eso: další hráč stojí, nebo eso přebije dalším esem a povinnost stát přechází na hráče za ním; pětka nepřebíjí sedmičku | otočení karty ukáže účinek a příklad |
 | 5 | Král Kandahár | vývojový diagram „je vrchní karta kárová?“ a příklad 7♣ → 7♥ → 7♦ → K♦ | tlačítko „Král Kandahár!“ se zvukem |
 | 6 | Rychlá dvojka | kruh hráčů A–D se šipkami směru podle příkladu z pravidel | animace přepnutí směru s odpočtem |
 | 7 | Rychlík | tři šestky naráz, žolík jako náhrada, volba vrchní karty | výběr vrchní karty tažením |
@@ -107,17 +110,20 @@ Další požadavky:
 - Text pravidel je uložený strukturovaně (CMS nebo Markdown), aby šel upravit bez programátora. Každá verze pravidel má datum.
 - Ke každé infografice existuje textová verze pro čtečky a tisk.
 - Ke stažení: pravidla A4 v PDF a kapesní tahák ve velikosti karty.
+- S volitelným herním modulem přibude u každého zastavení tlačítko „Vyzkoušej si“, které spustí tu situaci ve hře.
 
-## Hra: režimy a herní zážitek
+## Volitelná hra: režimy a herní zážitek
 
-Hra běží v prohlížeči bez instalace a registrace. Všechny režimy používají stejný herní engine, takže pravidla platí všude stejně.
+Hra je volitelná varianta navíc, web s pravidly funguje i bez ní. Hra proti počítači je volitelný modul (fáze 2), hra s přáteli případná pozdější fáze (fáze 3). Vstup do hry je jen vedlejší odkaz „Zahrát si – varianta“.
+
+Pokud hra vznikne, poběží v prohlížeči bez instalace a registrace. Všechny režimy použijí stejný herní engine, takže pravidla platí všude stejně. Herní stůl je světlý jako zbytek webu.
 
 | Režim | Hráči | Popis | Fáze |
 | --- | --- | --- | --- |
-| Výuková hra | 1 + 2 boti | řízená první hra s nápovědami, projde situace z infografiky | MVP |
-| Proti počítači | 1 + 1 až 5 botů | volba obtížnosti a počtu soupeřů, funguje i offline | MVP |
-| Soukromá místnost | 2–6 lidí, volná místa doplní boti | hra s přáteli přes odkaz nebo kód | MVP |
-| Rychlá hra s cizími | 2–6 lidí | veřejné přiřazování do her | fáze 2 |
+| Výuková hra | 1 + 2 boti | řízená první hra s nápovědami, projde situace z infografiky | fáze 2 (volitelná) |
+| Proti počítači | 1 + 1 až 5 botů | volba obtížnosti a počtu soupeřů, funguje i offline | fáze 2 (volitelná) |
+| Soukromá místnost | 2–6 lidí, volná místa doplní boti | hra s přáteli přes odkaz nebo kód | fáze 3 (volitelná) |
+| Rychlá hra s cizími | 2–6 lidí | veřejné přiřazování do her | fáze 3 (volitelná) |
 
 ### Boti (postavy z Nuslí)
 
@@ -143,7 +149,7 @@ Boti hrají s lidským zpožděním zhruba 1–2 s. Reakční doba na rychlou dv
 
 ### Herní stůl
 
-- Mobil na prvním místě, na výšku i na šířku. Ruka dole, balíčky uprostřed, soupeři kolem stolu v nuselské hospodě.
+- Mobil na prvním místě, na výšku i na šířku. Ruka dole, balíčky uprostřed, soupeři kolem světlého stolu v nuselské hospodě. Deska je kreslená a světlá, žádné tmavé dřevo ani zelené sukno.
 - Na začátku kola je vidět spodní karta dobíracího balíčku, protože rozhoduje o první kartě.
 - Stále viditelné: směr hry, hráč na tahu, aktivní účinek (např. „lízáš 6“, „stůjíš“) a barva ohlášená dámou.
 - Povolené karty jsou zvýrazněné. Zkušení hráči si zvýraznění vypnou.
@@ -153,7 +159,7 @@ Boti hrají s lidským zpožděním zhruba 1–2 s. Reakční doba na rychlou dv
 
 ## Specifikace herní logiky
 
-Pravidla hlídá jeden sdílený herní engine, který používá hra proti počítači i multiplayer server. Před začátkem vývoje musí zadavatel rozhodnout 18 nejasností z tabulky níže.
+Ve volitelné hře hlídá pravidla jeden sdílený herní engine, který používá hra proti počítači i multiplayer server. Před začátkem vývoje musí zadavatel rozhodnout 18 nejasností z tabulky níže.
 
 ### Architektura enginu
 
@@ -169,7 +175,7 @@ Pravidla hlídá jeden sdílený herní engine, který používá hra proti poč
 2. Dáma a dvojka jdou na cokoliv kromě aktivní pětky, sedmičky nebo esa.
 3. Žolík převezme hodnotu, barvu i účinek karty, na kterou byl položen. Po sedmičce a žolíkovi se lížou 4 karty, po pětce a žolíkovi 6.
 4. Aktivní pětka: přebij pětkou, nebo lízni 3 karty za každou pětku v řadě. Sedmička obdobně za 2 karty. Pětka a sedmička se navzájem nepřebíjejí.
-5. Aktivní eso: přebij esem, nebo stůj. Povinnost stát přechází na dalšího hráče.
+5. Aktivní eso: další hráč stojí, nebo eso přebije dalším esem. Povinnost stát pak přechází na hráče za ním.
 6. Dvojka obrací směr a jde přebít další dvojkou. Ve dvou hráčích působí jako eso.
 7. K♦ jde jen na károvou kartu a hráč musí ohlásit „Král Kandahár!“. Na aktivní károvou kartu ruší její účinek, u řady pětek či sedmiček rozhoduje poslední karta.
 8. Rychlík: tři šestky naráz, nejvýš dvě nahrazené žolíkem, barva na barvu, hráč zvolí vrchní kartu.
@@ -205,7 +211,7 @@ Online hra je navržená pro 2–6 hráčů. Pravidla počet hráčů neomezují
 
 ## Technické a provozní požadavky
 
-Doporučená architektura je obsahový web na CDN, sdílený engine v TypeScriptu a autoritativní WebSocket server pro multiplayer. Dodavatel může navrhnout jiné technologie, pokud je zdůvodní.
+Pro MVP stačí obsahový web na CDN. Volitelná hra k němu přidá sdílený engine v TypeScriptu a pro multiplayer autoritativní WebSocket server. Dodavatel může navrhnout jiné technologie, pokud je zdůvodní.
 
 ### Doporučená architektura
 
@@ -213,7 +219,7 @@ Doporučená architektura je obsahový web na CDN, sdílený engine v TypeScript
 - **Ilustrace a animace:** vrstvené SVG, scrollování a parallax např. přes GSAP ScrollTrigger, postavy v Lottie nebo Rive. Bitmapy ve WebP nebo AVIF.
 - **Herní klient:** TypeScript, vykreslení v DOM a SVG kvůli přístupnosti. Canvas (např. PixiJS) jen když to bude nutné pro výkon.
 - **Multiplayer server:** Node.js s WebSockety (např. Colyseus nebo Socket.IO). Klient posílá jen záměr tahu, server ho ověří enginem a rozešle nový stav. Ruce soupeřů klient nikdy nedostane.
-- **Data:** místnosti v paměti nebo Redisu. Databáze (např. PostgreSQL) až pro účty a žebříček ve fázi 2.
+- **Data:** místnosti v paměti nebo Redisu. Databáze (např. PostgreSQL) až pro účty a žebříček ve fázi 3.
 - **Hosting:** web na CDN (Vercel, Netlify nebo Cloudflare), herní server na VPS nebo PaaS v EU.
 
 ### Požadavky
@@ -227,7 +233,7 @@ Doporučená architektura je obsahový web na CDN, sdílený engine v TypeScript
 | Přístupnost | obsah podle WCAG 2.2 AA; hra ovladatelná klávesnicí, čtečka oznamuje tahy; volitelný čtyřbarevný balíček, aby se barvy daly rozlišit i bez červené a černé |
 | Jazyk | čeština; struktura připravená na angličtinu |
 | SEO | cílové dotazy „nuselské prší“, „pravidla prší“, „prší online“; sitemap, obrázky pro sdílení u každé stránky |
-| Analýza návštěvnosti | bez cookies (Plausible nebo Umami), tedy bez cookie lišty; měří zahájené a dohrané hry, výukové hry, sdílené místnosti |
+| Analýza návštěvnosti | bez cookies (Plausible nebo Umami), tedy bez cookie lišty; měří čtení pravidel a stažení PDF, s volitelnou hrou i zahájené a dohrané hry, výukové hry a sdílené místnosti |
 | Osobní údaje | bez registrace se ukládá jen přezdívka a anonymní ID v prohlížeči; stránka se zásadami ochrany údajů |
 | Bezpečnost a férovost | míchání na serveru kryptograficky bezpečným generátorem, kontrola každého tahu, omezení počtu požadavků |
 | Provoz | sledování chyb (např. Sentry), záznam každé hry pro přehrání sporu, zálohy |
@@ -238,30 +244,39 @@ Doporučená architektura je obsahový web na CDN, sdílený engine v TypeScript
 
 > *Diagram: fáze projektu · šířky pásů nejsou v měřítku času – k vidění v online verzi zadání.*
 
-Fáze 2 a 3 jsou volitelné a začnou až podle návštěvnosti po spuštění. Termíny i rozsah níže jsou hrubý odhad pro porovnání nabídek, ne cenová nabídka.
+MVP je samotný web s pravidly. Hra proti počítači (fáze 2) a hra s přáteli (fáze 3) jsou volitelné a začnou jen tehdy, když o ně po spuštění bude zájem. Termíny i rozsah níže jsou hrubý odhad pro porovnání nabídek, ne cenová nabídka.
 
-| Část MVP | Orientační rozsah (člověkodny) |
-| --- | --- |
-| Ilustrace: panorama, scény, postavy, 15 karet, ikony | 25–40 |
-| Návrh UX a UI webu i hry | 10–15 |
-| Obsahový web s animovanou infografikou | 15–25 |
-| Herní klient: stůl, animace, hlášení | 15–25 |
-| Multiplayer server a místnosti | 15–20 |
-| Herní engine a automatické testy | 10–15 |
-| Boti ve třech obtížnostech | 8–12 |
-| Testování, ladění a spuštění | 8–12 |
-| **Celkem** | **106–164** |
+| Část | Fáze | Orientační rozsah (člověkodny) |
+| --- | --- | --- |
+| Ilustrace: panorama, 9 scén, maskoti, 15 karet, ikony | 1 – MVP | 20–32 |
+| Návrh UX a UI webu | 1 – MVP | 6–9 |
+| Web s pravidly a animovanou infografikou na úvodní stránce | 1 – MVP | 15–25 |
+| Testování, ladění a spuštění webu | 1 – MVP | 4–6 |
+| **Celkem MVP** | **1 – MVP** | **45–72** |
+| Herní engine a automatické testy | 2 – volitelná | 10–15 |
+| Herní klient: světlý stůl, animace, hlášení, výuková hra | 2 – volitelná | 15–25 |
+| Boti ve třech obtížnostech | 2 – volitelná | 8–12 |
+| Ilustrace: boti a avatary hráčů | 2 – volitelná | 5–8 |
+| Návrh UI herního stolu | 2 – volitelná | 4–6 |
+| Testování a spuštění hry | 2 – volitelná | 2–3 |
+| **Celkem hra proti počítači** | **2 – volitelná** | **44–69** |
+| Multiplayer server a místnosti | 3 – volitelná | 15–20 |
+| Testování multiplayeru | 3 – volitelná | 2–3 |
+| **Celkem hra s přáteli** | **3 – volitelná** | **17–23** |
+| **Celkem všechny fáze** | **1–3** | **106–164** |
 
 ## Akceptační kritéria a testovací scénáře
 
-Web se spustí, až projdou všechny scénáře automatickými testy enginu a hru otestují hráči, kteří Nuselské prší znají.
+Web s pravidly se spustí, až splní kritéria níže a pravidla otestují hráči, kteří Nuselské prší znají. Scénáře v tabulce jsou kontrolní příklady pro text infografiky. S volitelnou hrou je musí projít i automatické testy enginu.
 
-- [ ] Všech 22 scénářů níže prochází automatickými testy enginu.
+- [ ] Text a příklady infografiky odpovídají všem 22 scénářům níže. S volitelnou hrou je navíc prochází automatické testy enginu.
 - [ ] Text pravidel na webu odpovídá schválené verzi pravidel.
-- [ ] Hra proti počítači jde dohrát na iOS Safari a Android Chrome.
-- [ ] Místnost se 6 hráči odehraje 50 kol bez rozjetí stavu mezi klienty.
+- [ ] Na úvodní stránce je bez jakékoli interakce (klik ani posun) vidět přehled všech 9 kapitol infografiky, na mobilu 375 × 667 px i na desktopu 1366 × 768 px.
+- [ ] Světlá paleta splňuje kontrast WCAG 2.2 AA: běžný text aspoň 4,5 : 1, velký text a ikony aspoň 3 : 1, i na akvarelových plochách.
 - [ ] Lighthouse na mobilu aspoň 90 a audit přístupnosti bez závažných chyb.
-- [ ] Betatest s aspoň 10 hráči, kteří hru znají z reálu.
+- [ ] Betatest pravidel s aspoň 10 hráči, kteří hru znají z reálu.
+- [ ] S volitelnou hrou (fáze 2): hra proti počítači jde dohrát na iOS Safari a Android Chrome.
+- [ ] S fází 3: místnost se 6 hráči odehraje 50 kol bez rozjetí stavu mezi klienty.
 
 | # | Situace | Očekávaný výsledek |
 | --- | --- | --- |
@@ -293,12 +308,14 @@ Web se spustí, až projdou všechny scénáře automatickými testy enginu a hr
 Tyto otázky je potřeba rozhodnout ve fázi 0, protože ovlivňují rozpočet, termín i výběr dodavatele.
 
 - [ ] Rozhodnout 18 nejasností v pravidlech (tabulka v kapitole Specifikace herní logiky).
+- [ ] Jestli hra proti počítači vůbec patří do prvního vydání, nebo až do volitelné fáze 2 podle zájmu o web s pravidly.
+- [ ] Jestli web nabídne volitelný tmavý režim, nebo zůstane jen světlý.
 - [ ] Kdo web postaví: agentura, freelancer, nebo vlastní vývoj s AI nástroji.
 - [ ] Rozpočet a cílový termín spuštění.
 - [ ] Kterého ilustrátora oslovit a do kdy chceme stylové skici.
-- [ ] Ověřit a zaregistrovat nuselskeprsi.cz, případně i variantu s pomlčkou.
+- [ ] Ověřit a zaregistrovat nuselskeprsi.cz, případně i variantu s pomčkou.
 - [ ] Kdo je autorem a správcem oficiálních pravidel a kdo schvaluje jejich změny.
 - [ ] Příběh vzniku hry: kdo ji vymyslel, kdy a ve které nuselské hospodě. Obsah pro stránku Nusle a hra.
 - [ ] Spolupráce s MČ Praha 2 a Praha 4, Divadlem Na Fidlovačce nebo místními hospodami (turnaj, propagace). Užití jejich jmen a log jen se souhlasem.
 - [ ] Financování provozu: žádné, dobrovolný příspěvek, nebo prodej tištěných karet.
-- [ ] Angličtina už v MVP, nebo až ve fázi 2.
+- [ ] Angličtina už v MVP, nebo až později podle zájmu.
