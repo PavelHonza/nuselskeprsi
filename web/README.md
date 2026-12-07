@@ -1,6 +1,13 @@
-# Varianta: hra proti počítači
+# Prototyp webu nuselskeprsi.cz
 
-Tohle je volitelný doplněk k [oficiálním pravidlům Nuselského prší](../../README.md). Je to klikací prototyp, ve kterém si pravidla vyzkoušíte proti počítači. Pravidla nijak nemění. Kdyby se hra od pravidel někde lišila, platí text pravidel.
+Klikací prototyp webu. Na první obrazovce jsou hned pravidla, hra je jen doplňková varianta.
+
+| Soubor | Stránka |
+| --- | --- |
+| [index.html](index.html) | **Úvodní stránka = pravidla.** Všech 9 kapitol oficiálních pravidel jako trasa po Nuslích (každá kapitola je jedna „zastávka“), s tabulkou bodů a příklady. Pravidla začínají hned pod kresleným panoramatem, na telefonu i na počítači. |
+| [hra.html](hra.html) | **Varianta: hra proti počítači.** Vede na ni odkaz „Zahrát si“ v menu a na konci pravidel. |
+
+Obě stránky mají světlý vzhled: papírové pozadí, kresba tuší s jemnými akvarelovými výplněmi, tramvajová červená jen jako akcent. Světlé zůstávají i při tmavém režimu systému.
 
 Online verze, soukromá, dokud ji nenasdílíte: https://claude.ai/artifact/YajoVtPboFmqWRCkBjqQhr
 
@@ -8,15 +15,19 @@ Online verze, soukromá, dokud ji nenasdílíte: https://claude.ai/artifact/Yajo
 
 Stačí otevřít [index.html](index.html) v prohlížeči. Písma se načítají z Google Fonts, bez internetu se použije záložní písmo.
 
-Hru jde spustit i přes lokální server z kořene repozitáře:
+Přes lokální server z kořene repozitáře:
 
 ```powershell
-python -m http.server 8765 -d varianty/hra-proti-pocitaci
+python -m http.server 8766 -d web
 ```
 
-Pak otevřete http://localhost:8765.
+Pak otevřete http://localhost:8766.
 
-## Co hra umí
+## Varianta: hra proti počítači
+
+Hra pravidla nijak nemění. Kdyby se od nich někde lišila, platí text pravidel.
+
+### Co hra umí
 
 - Hra s 1–5 počítačovými soupeři ve třech obtížnostech: Nováček z Folimanky, Štamgast a Mistr Kandahár.
 - Všechna pravidla z kapitol 1–9:
@@ -34,9 +45,9 @@ Pak otevřete http://localhost:8765.
 
 Kontrola: v konzoli prohlížeče spusťte `npTest(150)`. Příkaz odsimuluje 150 partií mezi počítačovými hráči a ověří, že ve hře je pořád všech 55 karet.
 
-## Volby tam, kde pravidla nejsou jednoznačná
+### Volby tam, kde pravidla nejsou jednoznačná
 
-[Zadání webu](../../docs/zadani.md) uvádí 18 nejasností k rozhodnutí. Hra do té doby používá tyto volby:
+[Zadání webu](../docs/zadani.md) uvádí 18 nejasností k rozhodnutí. Hra do té doby používá tyto volby:
 
 - Kolo prohrává hráč s nejvyšším součtem bodů. Při shodě prohrává ten, kdo je ve směru hry blíž vítězi.
 - Partie má 5 kol. Pořadí určuje nejméně proher, potom nejméně bodů.

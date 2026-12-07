@@ -119,6 +119,6 @@ Kolo končí okamžikem, kdy některý hráč vyloží poslední kartu z ruky. O
 | --- | --- |
 | [docs/zdroj/pravidla-nuselske-prsi.docx](docs/zdroj/pravidla-nuselske-prsi.docx) | Zdrojový dokument pravidel. Obsahuje i původní neformální poznámky, ze kterých pravidla vznikla. |
 | [docs/zadani.md](docs/zadani.md) | Zadání webu nuselskeprsi.cz, který pravidla představí jako kreslenou infografiku propojenou s Nuslemi |
-| [varianty/hra-proti-pocitaci/](varianty/hra-proti-pocitaci/) | **Varianta:** hratelný prototyp hry proti počítači. Je to volitelný doplněk k pravidlům, ne jejich náhrada. |
+| [web/](web/) | Prototyp webu nuselskeprsi.cz. Úvodní stránka jsou přímo tato pravidla, světlý vzhled. **Varianta:** hra proti počítači je na samostatné stránce jako volitelný doplněk, ne náhrada pravidel. |
 
 Původní poznámky ve zdrojovém dokumentu se od oficiálních pravidel místy liší. Například podle poznámek prohrává hráč s nejmenším počtem bodů a 50 bodů má „červená dáma“. Platí vždy text pravidel výše.
