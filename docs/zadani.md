@@ -8,7 +8,7 @@ Web nuselskeprsi.cz je především domovem oficiálních pravidel karetní hry 
 
 - **Pravidla jako infografika na úvodní stránce.** Každá kapitola pravidel má své nuselské místo a postavu, například Nuselský most, Botič nebo Divadlo Na Fidlovačce.
 - **Světlá kreslená grafika Nuslí.** Ručně kreslené panorama čtvrti lehkou tušovou linkou se světlými akvarelovými plochami na krémovém papíře, plus vlastní dvorní karty a rub balíčku.
-- **Volitelně: hra online.** Doplněk za vedlejším odkazem „Zahrát si – varianta“. Proti počítači ve třech obtížnostech jako volitelný modul, s přáteli přes odkaz (2–6 hráčů) až v případné pozdější fázi.
+- **Volitelně: hra online.** Doplněk za vedlejším odkazem „Zahrát si – varianta“. Proti počítači ve třech obtížnostech nebo s přáteli v online místnosti přes odkaz (2–6 hráčů, volná místa doplní počítač). Obojí už funguje v prototypu.
 
 Zdrojem pravidel je dokument „Nuselské prší – Oficiální pravidla hry“ (9 kapitol). Hraje se jen o body, bez peněz a sázek. Dostupnost domény nuselskeprsi.cz je potřeba ověřit a doménu zaregistrovat.
 
@@ -19,11 +19,11 @@ Web má nováčka naučit Nuselské prší do 5 minut a u stolu rozhodnout každ
 1. **Naučit hru.** Infografika na úvodní stránce provede nováčka pravidly do 5 minut, bez jediného kliknutí navíc.
 2. **Rozhodovat spory.** Web je referenční zdroj oficiálních pravidel s datem verze, na který se u stolu odkazuje.
 3. **Propojit hru s Nuslemi.** Web funguje i jako pozvánka do čtvrti a lokální suvenýr.
-4. **Volitelně si zahrát.** Pokud vznikne herní varianta, poběží bez instalace a registrace. Hra s přáteli z odkazu přes WhatsApp nebo Messenger přijde až v pozdější fázi.
+4. **Volitelně si zahrát.** Pokud vznikne herní varianta, poběží bez instalace a registrace. Patří k ní i hra s přáteli přes odkaz poslaný třeba přes WhatsApp nebo Messenger.
 
 | Skupina | Co hledá | Co jí web dá |
 | --- | --- | --- |
-| Parta, která Nuselské prší už hraje | rozhodnutí sporu, hru na dálku | přehledná pravidla po ruce u stolu, později volitelně herní místnost přes odkaz |
+| Parta, která Nuselské prší už hraje | rozhodnutí sporu, hru na dálku | přehledná pravidla po ruce u stolu, volitelně herní místnost přes odkaz |
 | Hráči klasického prší | co je tady jinak | srovnání „co je jinak“ hned na úvodní stránce |
 | Místní z Nuslí (Praha 2 a 4) | lokální identitu, zábavu | kreslená mapa, příběhy míst |
 | Hráči karetních her online | rychlou partii | volitelná hra proti počítači bez registrace |
@@ -32,7 +32,7 @@ Web má nováčka naučit Nuselské prší do 5 minut a u stolu rozhodnout každ
 
 ## Struktura webu
 
-> *Diagram: mapa stránek · úvod = pravidla, hra a žebříček jsou volitelné – k vidění v online verzi zadání.*
+> *Diagram: mapa stránek – úvod = pravidla, hra a žebříček jsou volitelné. K vidění v online verzi zadání.*
 
 Úvodní stránkou jsou rovnou pravidla, bez vstupní stránky či rozcestníku a jen s úzkým záhlavím s výřezem panoramatu Nuslí. Pokud vznikne hra, vede na ni jen vedlejší, zřetelně popsaný odkaz „Zahrát si – varianta“ v záhlaví a na konci pravidel. Tlačítko „Vyzkoušej si“ u zastavení pak otevře herní stůl s připravenou situací.
 
@@ -114,15 +114,15 @@ Další požadavky:
 
 ## Volitelná hra: režimy a herní zážitek
 
-Hra je volitelná varianta navíc, web s pravidly funguje i bez ní. Hra proti počítači je volitelný modul (fáze 2), hra s přáteli případná pozdější fáze (fáze 3). Vstup do hry je jen vedlejší odkaz „Zahrát si – varianta“.
+Hra je volitelná varianta navíc, web s pravidly funguje i bez ní. Hra proti počítači a soukromá místnost s přáteli tvoří volitelnou fázi 2 a obě už fungují v [prototypu](https://pavelhonza.github.io/nuselskeprsi/hra.html), veřejné hry s cizími jsou fáze 3. Vstup do hry je jen vedlejší odkaz „Zahrát si – varianta“.
 
 Pokud hra vznikne, poběží v prohlížeči bez instalace a registrace. Všechny režimy použijí stejný herní engine, takže pravidla platí všude stejně. Herní stůl je světlý jako zbytek webu.
 
 | Režim | Hráči | Popis | Fáze |
 | --- | --- | --- | --- |
 | Výuková hra | 1 + 2 boti | řízená první hra s nápovědami, projde situace z infografiky | fáze 2 (volitelná) |
-| Proti počítači | 1 + 1 až 5 botů | volba obtížnosti a počtu soupeřů, funguje i offline | fáze 2 (volitelná) |
-| Soukromá místnost | 2–6 lidí, volná místa doplní boti | hra s přáteli přes odkaz nebo kód | fáze 3 (volitelná) |
+| Proti počítači | 1 + 1 až 5 botů | volba obtížnosti a počtu soupeřů, funguje i offline | fáze 2 (volitelná), hotová v prototypu |
+| Soukromá místnost | 2–6 lidí, volná místa doplní boti | hra s přáteli přes odkaz nebo kód | fáze 2 (volitelná), hotová v prototypu |
 | Rychlá hra s cizími | 2–6 lidí | veřejné přiřazování do her | fáze 3 (volitelná) |
 
 ### Boti (postavy z Nuslí)
@@ -134,6 +134,10 @@ Pokud hra vznikne, poběží v prohlížeči bez instalace a registrace. Všechn
 Boti hrají s lidským zpožděním zhruba 1–2 s. Reakční doba na rychlou dvojku závisí na obtížnosti.
 
 ### Soukromá místnost
+
+Místnost už funguje v prototypu. Hostitel dostane čtyřmístný kód a odkaz, hráči zadají jen jméno a volná místa doplní počítač. Za odpojeného hráče hraje počítač, po návratu stejným odkazem hráč dostane své místo zpět a kdo přijde do rozehrané hry, převezme místo počítače.
+
+Do produkční verze z bodů níže zbývá QR kód, výběr postavičky, časový limit na tah, přepínač rychlé dvojky, předpřipravené hlášky a držení místa 60 s.
 
 - Hostitel založí místnost a dostane odkaz, krátký kód a QR kód pro hru u jednoho stolu.
 - Hráč zadá jen přezdívku a vybere postavičku.
@@ -159,7 +163,7 @@ Boti hrají s lidským zpožděním zhruba 1–2 s. Reakční doba na rychlou dv
 
 ## Specifikace herní logiky
 
-Ve volitelné hře hlídá pravidla jeden sdílený herní engine, který používá hra proti počítači i multiplayer server. Před začátkem vývoje musí zadavatel rozhodnout 18 nejasností z tabulky níže.
+Ve volitelné hře hlídá pravidla jeden sdílený herní engine, který používá hra proti počítači, soukromé místnosti i případný herní server pro veřejné hry. Před začátkem vývoje musí zadavatel rozhodnout 18 nejasností z tabulky níže.
 
 ### Architektura enginu
 
@@ -204,23 +208,24 @@ Ve volitelné hře hlídá pravidla jeden sdílený herní engine, který použ�
 | 14 | Rychlík na aktivní 5, 7 nebo eso | Pravidla neuvádějí | Nesmí | Ke schválení |
 | 15 | Žolík navrchu rychlíku | Co zrcadlí | Šestku pod sebou, včetně její barvy | Ke schválení |
 | 16 | Kolo skončí zvláštní kartou | Platí její účinek | Ne, kolo končí okamžitě | Ke schválení |
-| 17 | Rychlá dvojka online | Jak dlouho čekat | Do tahu hráče na řadě, nejvýš 3 s. Rozhoduje čas přijetí na serveru | Ke schválení |
+| 17 | Rychlá dvojka online | Jak dlouho čekat | Do tahu hráče na řadě, nejvýš 3 s. Rozhoduje čas přijetí u hostitele místnosti, ve veřejných hrách na serveru | Ke schválení |
 | 18 | Tresty za neplatný tah | Online engine neplatný tah nepustí | Tresty jen za hlášení. Chybné rozdání a lichý počet karet online nenastanou, zůstávají jen v textu pravidel | Ke schválení |
 
 Online hra je navržená pro 2–6 hráčů. Pravidla počet hráčů neomezují, 55 karet by stačilo i pro víc.
 
 ## Technické a provozní požadavky
 
-Pro MVP stačí obsahový web na CDN. Volitelná hra k němu přidá sdílený engine v TypeScriptu a pro multiplayer autoritativní WebSocket server. Dodavatel může navrhnout jiné technologie, pokud je zdůvodní.
+Pro MVP stačí obsahový web na CDN. Volitelná hra k němu přidá sdílený engine v TypeScriptu. Soukromé místnosti běží bez vlastního serveru, autoritativní WebSocket server je potřeba až pro veřejné hry ve fázi 3. Dodavatel může navrhnout jiné technologie, pokud je zdůvodní.
 
 ### Doporučená architektura
 
 - **Obsahový web:** Astro nebo Next.js, pravidla v Markdownu nebo headless CMS. Obsah se renderuje na serveru kvůli SEO.
 - **Ilustrace a animace:** vrstvené SVG, scrollování a parallax např. přes GSAP ScrollTrigger, postavy v Lottie nebo Rive. Bitmapy ve WebP nebo AVIF.
 - **Herní klient:** TypeScript, vykreslení v DOM a SVG kvůli přístupnosti. Canvas (např. PixiJS) jen když to bude nutné pro výkon.
-- **Multiplayer server:** Node.js s WebSockety (např. Colyseus nebo Socket.IO). Klient posílá jen záměr tahu, server ho ověří enginem a rozešle nový stav. Ruce soupeřů klient nikdy nedostane.
-- **Data:** místnosti v paměti nebo Redisu. Databáze (např. PostgreSQL) až pro účty a žebříček ve fázi 3.
-- **Hosting:** web na CDN (Vercel, Netlify nebo Cloudflare), herní server na VPS nebo PaaS v EU.
+- **Soukromé místnosti:** prohlížeče se spojí napřímo přes WebRTC, v prototypu přes knihovnu PeerJS a její veřejný zprostředkovací server. Hru řídí prohlížeč hostitele: míchá, ověřuje tahy enginem a každému hráči posílá jen jeho karty. Hostitel by teoreticky mohl podvádět, mezi přáteli to nevadí.
+- **Herní server pro veřejné hry (fáze 3):** Node.js s WebSockety (např. Colyseus nebo Socket.IO). Klient posílá jen záměr tahu, server ho ověří enginem a rozešle nový stav. Ruce soupeřů klient nikdy nedostane.
+- **Data:** soukromé místnosti žijí jen v prohlížeči hostitele, veřejné hry ve fázi 3 v paměti serveru nebo v Redisu. Databáze (např. PostgreSQL) až pro účty a žebříček ve fázi 3.
+- **Hosting:** web na CDN (Vercel, Netlify nebo Cloudflare), herní server pro fázi 3 na VPS nebo PaaS v EU.
 
 ### Požadavky
 
@@ -235,16 +240,16 @@ Pro MVP stačí obsahový web na CDN. Volitelná hra k němu přidá sdílený e
 | SEO | cílové dotazy „nuselské prší“, „pravidla prší“, „prší online“; sitemap, obrázky pro sdílení u každé stránky |
 | Analýza návštěvnosti | bez cookies (Plausible nebo Umami), tedy bez cookie lišty; měří čtení pravidel a stažení PDF, s volitelnou hrou i zahájené a dohrané hry, výukové hry a sdílené místnosti |
 | Osobní údaje | bez registrace se ukládá jen přezdívka a anonymní ID v prohlížeči; stránka se zásadami ochrany údajů |
-| Bezpečnost a férovost | míchání na serveru kryptograficky bezpečným generátorem, kontrola každého tahu, omezení počtu požadavků |
+| Bezpečnost a férovost | míchání kryptograficky bezpečným generátorem (v soukromé místnosti v prohlížeči hostitele, ve veřejných hrách na serveru), kontrola každého tahu, omezení počtu požadavků |
 | Provoz | sledování chyb (např. Sentry), záznam každé hry pro přehrání sporu, zálohy |
 | Bez hazardu | žádné sázky, výhry ani platby ve hře |
 | Předání | zdrojové kódy v Git repozitáři zadavatele, dokumentace nasazení, licence k ilustracím a písmům |
 
 ## Fáze a rozsah prací
 
-> *Diagram: fáze projektu · šířky pásů nejsou v měřítku času – k vidění v online verzi zadání.*
+> *Diagram: fáze projektu – šířky pásů nejsou v měřítku času. K vidění v online verzi zadání.*
 
-MVP je samotný web s pravidly. Hra proti počítači (fáze 2) a hra s přáteli (fáze 3) jsou volitelné a začnou jen tehdy, když o ně po spuštění bude zájem. Termíny i rozsah níže jsou hrubý odhad pro porovnání nabídek, ne cenová nabídka.
+MVP je samotný web s pravidly. Hra proti počítači a s přáteli (fáze 2) a veřejné hry s cizími (fáze 3) jsou volitelné a začnou jen tehdy, když o ně po spuštění bude zájem. Termíny i rozsah níže jsou hrubý odhad pro porovnání nabídek, ne cenová nabídka. Fáze 2 může vyjít z funkčního prototypu hry i místností.
 
 | Část | Fáze | Orientační rozsah (člověkodny) |
 | --- | --- | --- |
@@ -256,14 +261,15 @@ MVP je samotný web s pravidly. Hra proti počítači (fáze 2) a hra s přátel
 | Herní engine a automatické testy | 2 – volitelná | 10–15 |
 | Herní klient: světlý stůl, animace, hlášení, výuková hra | 2 – volitelná | 15–25 |
 | Boti ve třech obtížnostech | 2 – volitelná | 8–12 |
+| Soukromé místnosti přes odkaz (WebRTC podle prototypu) | 2 – volitelná | 5–8 |
 | Ilustrace: boti a avatary hráčů | 2 – volitelná | 5–8 |
 | Návrh UI herního stolu | 2 – volitelná | 4–6 |
 | Testování a spuštění hry | 2 – volitelná | 2–3 |
-| **Celkem hra proti počítači** | **2 – volitelná** | **44–69** |
-| Multiplayer server a místnosti | 3 – volitelná | 15–20 |
-| Testování multiplayeru | 3 – volitelná | 2–3 |
-| **Celkem hra s přáteli** | **3 – volitelná** | **17–23** |
-| **Celkem všechny fáze** | **1–3** | **106–164** |
+| **Celkem hra proti počítači a s přáteli** | **2 – volitelná** | **49–77** |
+| Herní server a přiřazování do veřejných her | 3 – volitelná | 12–16 |
+| Testování veřejných her | 3 – volitelná | 2–3 |
+| **Celkem veřejné hry** | **3 – volitelná** | **14–19** |
+| **Celkem všechny fáze** | **1–3** | **108–168** |
 
 ## Akceptační kritéria a testovací scénáře
 
@@ -276,7 +282,7 @@ Web s pravidly se spustí, až splní kritéria níže a pravidla otestují hrá
 - [ ] Lighthouse na mobilu aspoň 90 a audit přístupnosti bez závažných chyb.
 - [ ] Betatest pravidel s aspoň 10 hráči, kteří hru znají z reálu.
 - [ ] S volitelnou hrou (fáze 2): hra proti počítači jde dohrát na iOS Safari a Android Chrome.
-- [ ] S fází 3: místnost se 6 hráči odehraje 50 kol bez rozjetí stavu mezi klienty.
+- [ ] S fází 2: soukromá místnost se 6 hráči odehraje 50 kol bez rozjetí stavu mezi klienty.
 
 | # | Situace | Očekávaný výsledek |
 | --- | --- | --- |
@@ -308,7 +314,7 @@ Web s pravidly se spustí, až splní kritéria níže a pravidla otestují hrá
 Tyto otázky je potřeba rozhodnout ve fázi 0, protože ovlivňují rozpočet, termín i výběr dodavatele.
 
 - [ ] Rozhodnout 18 nejasností v pravidlech (tabulka v kapitole Specifikace herní logiky).
-- [ ] Jestli hra proti počítači vůbec patří do prvního vydání, nebo až do volitelné fáze 2 podle zájmu o web s pravidly.
+- [ ] Jestli hra proti počítači a s přáteli (obojí už funguje v prototypu) patří do prvního vydání, nebo až do volitelné fáze 2 podle zájmu o web s pravidly.
 - [ ] Jestli web nabídne volitelný tmavý režim, nebo zůstane jen světlý.
 - [ ] Kdo web postaví: agentura, freelancer, nebo vlastní vývoj s AI nástroji.
 - [ ] Rozpočet a cílový termín spuštění.
