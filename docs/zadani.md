@@ -8,7 +8,7 @@ Web nuselskeprsi.cz je především domovem oficiálních pravidel karetní hry 
 
 - **Pravidla jako infografika na úvodní stránce.** Každá kapitola pravidel má své nuselské místo a postavu, například Nuselský most, Botič nebo Divadlo Na Fidlovačce.
 - **Světlá kreslená grafika Nuslí.** Ručně kreslené panorama čtvrti lehkou tušovou linkou se světlými akvarelovými plochami na krémovém papíře, plus vlastní dvorní karty a rub balíčku.
-- **Volitelně: hra online.** Doplněk za vedlejším odkazem „Zahrát si – varianta“. Proti počítači ve třech obtížnostech nebo s přáteli v online místnosti přes odkaz (2–6 hráčů, volná místa doplní počítač). Obojí už funguje v prototypu.
+- **Volitelně: hra online.** Doplněk za vedlejším odkazem „Zahrát si“. Proti počítači ve třech obtížnostech nebo s přáteli v online místnosti přes odkaz (2–6 hráčů, volná místa doplní počítač). Obojí už funguje v prototypu.
 
 Zdrojem pravidel je dokument „Nuselské prší – Oficiální pravidla hry“ (9 kapitol). Hraje se jen o body, bez peněz a sázek. Dostupnost domény nuselskeprsi.cz je potřeba ověřit a doménu zaregistrovat.
 
@@ -34,7 +34,7 @@ Web má nováčka naučit Nuselské prší do 5 minut a u stolu rozhodnout každ
 
 > *Diagram: mapa stránek – úvod = pravidla, hra a žebříček jsou volitelné. K vidění v online verzi zadání.*
 
-Úvodní stránkou jsou rovnou pravidla, bez vstupní stránky či rozcestníku a jen s úzkým záhlavím s výřezem panoramatu Nuslí. Pokud vznikne hra, vede na ni jen vedlejší, zřetelně popsaný odkaz „Zahrát si – varianta“ v záhlaví a na konci pravidel. Tlačítko „Vyzkoušej si“ u zastavení pak otevře herní stůl s připravenou situací.
+Úvodní stránkou jsou rovnou pravidla, bez vstupní stránky či rozcestníku a jen s úzkým záhlavím s výřezem panoramatu Nuslí. Pokud vznikne hra, vede na ni jen vedlejší, zřetelně popsaný odkaz „Zahrát si“ v záhlaví a na konci pravidel. Tlačítko „Vyzkoušej si“ u zastavení pak otevře herní stůl s připravenou situací.
 
 ## Vizuální styl a kreslená grafika Nuslí
 
@@ -114,7 +114,7 @@ Další požadavky:
 
 ## Volitelná hra: režimy a herní zážitek
 
-Hra je volitelná varianta navíc, web s pravidly funguje i bez ní. Hra proti počítači a soukromá místnost s přáteli tvoří volitelnou fázi 2 a obě už fungují v [prototypu](https://pavelhonza.github.io/nuselskeprsi/hra.html), veřejné hry s cizími jsou fáze 3. Vstup do hry je jen vedlejší odkaz „Zahrát si – varianta“.
+Hra je volitelná varianta navíc, web s pravidly funguje i bez ní. Hra proti počítači a soukromá místnost s přáteli tvoří volitelnou fázi 2 a obě už fungují v [prototypu](https://pavelhonza.github.io/nuselskeprsi/hra.html), veřejné hry s cizími jsou fáze 3. Vstup do hry je jen vedlejší odkaz „Zahrát si“.
 
 Pokud hra vznikne, poběží v prohlížeči bez instalace a registrace. Všechny režimy použijí stejný herní engine, takže pravidla platí všude stejně. Herní stůl je světlý jako zbytek webu.
 
