@@ -5,7 +5,7 @@ Klikací prototyp webu. Na první obrazovce jsou hned pravidla, hra je jen dopl�
 | Soubor | Stránka |
 | --- | --- |
 | [index.html](index.html) | **Úvodní stránka = pravidla.** Všech 9 kapitol oficiálních pravidel jako trasa po Nuslích (každá kapitola je jedna „zastávka“), s tabulkou bodů a příklady. Pravidla začínají hned pod kresleným panoramatem, na telefonu i na počítači. |
-| [hra.html](hra.html) | **Varianta: hra proti počítači.** Vede na ni odkaz „Zahrát si“ v menu a na konci pravidel. |
+| [hra.html](hra.html) | **Varianta: hra proti počítači nebo online s kamarády.** Vede na ni odkaz „Zahrát si“ v menu a na konci pravidel. |
 
 Obě stránky mají světlý vzhled: papírové pozadí, kresba tuší s jemnými akvarelovými výplněmi, tramvajová červená jen jako akcent. Světlé zůstávají i při tmavém režimu systému.
 
@@ -29,7 +29,7 @@ python -m http.server 8766 -d web
 
 Pak otevřete http://localhost:8766.
 
-## Varianta: hra proti počítači
+## Varianta: hra proti počítači a online
 
 Hra pravidla nijak nemění. Kdyby se od nich někde lišila, platí text pravidel.
 
@@ -48,6 +48,24 @@ Hra pravidla nijak nemění. Kdyby se od nich někde lišila, platí text pravid
   - bodování a tácek s čárkami
 - Partie na 1, 3, 5 nebo 10 kol, nápověda hratelných karet a automatické dobírání.
 - Kreslené záhlaví s Nuslemi (Vyšehrad, Nuselský most, tramvaj) a tahák pravidel.
+
+### Online místnost
+
+Nad herním stolem je panel **Hrát online s kamarády**:
+
+1. Jeden hráč klikne na **Založit místnost** a napíše své jméno. Dostane čtyřmístný kód (např. `K7QX`) a odkaz `hra.html?mistnost=K7QX`, který pošle ostatním.
+2. Ostatní otevřou odkaz, nebo kliknou na **Připojit se kódem**. Napíšou jméno a přisednou ke stolu.
+3. Zakladatel zvolí počet hráčů u stolu (2–6), obtížnost počítače a délku partie a klikne na **Začít hru**. Volná místa doplní počítač.
+
+Jak to funguje:
+
+- Prohlížeče se spojují napřímo přes WebRTC. Knihovna [PeerJS](https://peerjs.com) 1.5.4 se načte z CDN (unpkg, záložně jsDelivr) až při založení nebo připojení, s kontrolou integrity (SRI). Spojení zprostředkuje veřejný server PeerJS, za přísnějšími sítěmi pomůže jeho TURN server. Vlastní server ani databáze nejsou potřeba.
+- Hru řídí prohlížeč zakladatele: míchá, hlídá pravidla a hraje za počítačové soupeře. Každému hráči posílá jen jeho karty, u ostatních jen jejich počet. Zakladatel proto musí mít stránku otevřenou, jeho odchodem místnost končí.
+- Kdo vypadne nebo obnoví stránku, za toho dál hraje počítač. Po novém připojení ze stejné záložky se hráč vrátí na své místo. Kdo se připojí do rozehrané hry, převezme místo počítačového soupeře.
+- Hlášení „Poslední!“ a „Král Kandahár!“: lidského hráče může jiný člověk chytit nejdřív 2 sekundy po zahrání karty.
+- Záznam hry se online píše ve třetí osobě, aby dával smysl všem u stolu.
+
+Online hra funguje jen přes http(s), tedy na veřejné adrese nebo přes lokální server. V soukromé kopii v Claude online hra nemusí fungovat, sandbox může blokovat spojení.
 
 Kontrola: v konzoli prohlížeče spusťte `npTest(150)`. Příkaz odsimuluje 150 partií mezi počítačovými hráči a ověří, že ve hře je pořád všech 55 karet.
 

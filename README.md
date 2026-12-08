@@ -1,6 +1,6 @@
 # Nuselské prší – oficiální pravidla hry
 
-Nuselské prší je karetní hra z pražských Nuslí, varianta klasického prší pro francouzské karty se žolíky. Tento repozitář je především domovem jejích **oficiálních pravidel**. Hra proti počítači je jen doplňková varianta, viz [Další obsah repozitáře](#další-obsah-repozitáře).
+Nuselské prší je karetní hra z pražských Nuslí, varianta klasického prší pro francouzské karty se žolíky. Tento repozitář je především domovem jejích **oficiálních pravidel**. Hra proti počítači a online hra s kamarády jsou jen doplňková varianta, viz [Další obsah repozitáře](#další-obsah-repozitáře).
 
 **Pravidla online:** https://pavelhonza.github.io/nuselskeprsi/
 
@@ -121,6 +121,6 @@ Kolo končí okamžikem, kdy některý hráč vyloží poslední kartu z ruky. O
 | --- | --- |
 | [docs/zdroj/pravidla-nuselske-prsi.docx](docs/zdroj/pravidla-nuselske-prsi.docx) | Zdrojový dokument pravidel. Obsahuje i původní neformální poznámky, ze kterých pravidla vznikla. |
 | [docs/zadani.md](docs/zadani.md) | Zadání webu nuselskeprsi.cz, který pravidla představí jako kreslenou infografiku propojenou s Nuslemi |
-| [web/](web/) | Prototyp webu nuselskeprsi.cz. Úvodní stránka jsou přímo tato pravidla, světlý vzhled. **Varianta:** hra proti počítači je na samostatné stránce jako volitelný doplněk, ne náhrada pravidel. |
+| [web/](web/) | Prototyp webu nuselskeprsi.cz. Úvodní stránka jsou přímo tato pravidla, světlý vzhled. **Varianta:** hra proti počítači a online hra v místnosti s kamarády jsou na samostatné stránce jako volitelný doplněk, ne náhrada pravidel. |
 
 Původní poznámky ve zdrojovém dokumentu se od oficiálních pravidel místy liší. Například podle poznámek prohrává hráč s nejmenším počtem bodů a 50 bodů má „červená dáma“. Platí vždy text pravidel výše.
