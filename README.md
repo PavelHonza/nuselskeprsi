@@ -4,10 +4,11 @@ Klikací prototyp webu. Na první obrazovce jsou hned pravidla, hra je jen dopl�
 
 | Soubor | Stránka |
 | --- | --- |
-| [index.html](index.html) | **Úvodní stránka = pravidla.** Všech 9 kapitol oficiálních pravidel jako trasa po Nuslích (každá kapitola je jedna „zastávka“), s tabulkou bodů a příklady. Pravidla začínají hned pod kresleným panoramatem, na telefonu i na počítači. |
+| [index.html](index.html) | **Úvodní stránka = pravidla.** Všech 9 kapitol oficiálních pravidel jako trasa po Nuslích (každá kapitola je jedna „zastávka“), s tabulkou bodů a příklady. Pravidla začínají hned pod záhlavím, na telefonu i na počítači. |
+| [zahlavi.svg](zahlavi.svg) | Záhlaví obou stránek jako sítotiskový plakát: Vyšehrad, Nuselský most, Pankrác, červená tramvaj a karty, které prší z nebe. Generuje ho skript [tools/zahlavi.py](../tools/zahlavi.py) (`python tools/zahlavi.py web/zahlavi.svg`). |
 | [hra.html](hra.html) | **Varianta: hra proti počítači nebo online s kamarády.** Vede na ni odkaz „Zahrát si“ v menu a na konci pravidel. |
 
-Obě stránky mají světlý vzhled: papírové pozadí, kresba tuší s jemnými akvarelovými výplněmi, tramvajová červená jen jako akcent. Světlé zůstávají i při tmavém režimu systému.
+Záhlaví je ve stylu sítotiskového plakátu: tyrkysová, tramvajová červená a černá tuš, linorytové šrafování a lehce posunutý červený tisk. Zbytek stránek zůstává světlý (papírové pozadí s jemným zrnem) a plakátový styl jen připomíná: černé obrysy rámečků, tvrdé posunuté stíny a tmavá patička. Světlé zůstávají i při tmavém režimu systému.
 
 **Veřejná verze:** https://pavelhonza.github.io/nuselskeprsi/ – GitHub Pages ji servíruje z větve `gh-pages`, která obsahuje jen složku `web/`. Po změně ve `web/` a commitu do `main` web aktualizujete z kořene repozitáře příkazem:
 
