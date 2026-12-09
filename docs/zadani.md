@@ -38,13 +38,13 @@ Web má nováčka naučit Nuselské prší do 5 minut a u stolu rozhodnout každ
 
 ## Vizuální styl a kreslená grafika Nuslí
 
-Web je světlý a vzdušný: lehká tušová linka a jemné akvarelové plochy na krémovém papíře. Kresba pravidla doprovází, nikdy je nepřekrývá. Základem je jedno ručně kreslené panorama Nuselského údolí, kde má každé pravidlo své místo a postavu.
+Záhlaví je sítotiskový plakát: černá linorytová linka se šrafy, ploché tyrkysové, azurové a červené barvy a červená vrstva s posunutým soutiskem. Zbytek webu zůstává světlý a vzdušný, jen s plakátovými prvky. Kresba pravidla doprovází, nikdy je nepřekrývá. Základem je jedno panorama Nuselského údolí, kde má každé pravidlo své místo a postavu.
 
 ### Styl
 
-- **Kresba.** Lehká ručně kreslená tušová linka se světlými, průsvitnými akvarelovými plochami a hodně volného papíru. Teplá, s humorem, ne dětská. Ilustrátor dodá 2–3 stylové skici na výběr.
-- **Barvy.** Podklad je světlý papír nebo krém, tramvajová červená, modrá Botiče a zelená Folimanky jen jako světlé lazury. Žádné tmavé dřevo ani tmavě zelené sukno, ani na herním stole. Karetní červená a černá zůstávají syté jen na kartách a v textu kvůli kontrastu WCAG AA.
-- **První obrazovka patří pravidlům.** Infografika s 9 kapitolami zabere většinu první obrazovky na mobilu 375 px i na desktopu. Panorama je jen úzký pruh v záhlaví nebo světlý podklad, žádný velký úvodní obrázek.
+- **Kresba.** Černá linorytová linka se šrafy, ploché barvy bez přechodů, zrno papíru a červená vrstva tištěná s mírným posunem jako u sítotisku. Teplá, s humorem, ne dětská. Záhlaví v prototypu je vlastní kresba v tomto stylu. Ilustrátor podle ní dodá finální panorama a scény.
+- **Barvy.** V záhlaví tyrkysová, azurová, tramvajová červená a černá, doplněné krémovou a žlutou na okna. Zbytek webu stojí na krémovém papíře se zrnem: černé obrysy, tvrdé posunuté stíny v tyrkysové nebo červené a tmavá patička s červenou linkou. Žádné tmavé dřevo ani tmavě zelené sukno, ani na herním stole. Karetní červená a černá zůstávají syté jen na kartách a v textu kvůli kontrastu WCAG AA.
+- **První obrazovka patří pravidlům.** Infografika s 9 kapitolami zabere většinu první obrazovky na mobilu 375 px i na desktopu. Plakát v záhlaví je jen pruh vysoký 118–236 px, žádný velký úvodní obrázek.
 - **Písmo.** Titulkové plakátové nebo ručně psané a čitelné bezpatkové pro text. Obě s plnou českou diakritikou.
 - **Světlý režim je výchozí.** Tmavý režim je nanejvýš volitelný a může přijít později, případně s noční variantou panoramatu s rozsvícenými lampami a okny hospod.
 
